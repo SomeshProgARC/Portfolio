@@ -157,6 +157,7 @@
     var Cls = def.cls || (def.cls = def.make(DCLogic, window.SITE));
     var inst = new Cls(props || {});
     host.__inst = inst;
+    inst.__host = host;
     inst.__render = function () {
       var vals;
       try { vals = inst.renderVals(); } catch (e) { console.error(name, e); return; }

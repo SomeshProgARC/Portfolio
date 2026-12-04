@@ -34,6 +34,15 @@ What you can edit:
 
 Images you upload go to `images/uploads/`.
 
+### One-click sign-in (optional, about 10 minutes, free)
+
+To use **Sign In with GitHub** instead of pasting a token, run the free Sveltia sign-in helper on Cloudflare:
+
+1. Create a free Cloudflare account and deploy [sveltia-cms-auth](https://github.com/sveltia/sveltia-cms-auth) with its **Deploy to Cloudflare Workers** button. Copy the worker address (`https://sveltia-cms-auth.<name>.workers.dev`).
+2. On GitHub, create an OAuth app at **Settings → Developer settings → OAuth Apps → New OAuth App**. Callback URL: the worker address followed by `/callback`. Generate a client secret.
+3. In the worker's **Settings → Variables**, add `GITHUB_CLIENT_ID`, `GITHUB_CLIENT_SECRET` (encrypted) and `ALLOWED_DOMAINS` (your site's hostname, for example `someshprogarc.github.io`).
+4. In `admin/config.yml`, uncomment `base_url` and paste the worker address.
+
 ### Make the GitHub token (once)
 
 1. GitHub → **Settings** → **Developer settings** → **Personal access tokens** → **Fine-grained tokens** → **Generate new token**.
@@ -47,8 +56,11 @@ Edit the JSON files in `content/` directly on GitHub (pencil icon) and commit. K
 
 ## Go live on GitHub Pages
 
-1. In this repository: **Settings** → **Pages** → **Build and deployment** → Source: **Deploy from a branch** → Branch: `main`, folder `/ (root)` → **Save**.
-2. After a minute the site is at `https://someshprogarc.github.io/Portfolio/`.
+1. In this repository: **Settings** → **Pages** → **Build and deployment** → Source: **GitHub Actions**.
+2. Every push (and every save from the admin page) runs **Publish site** (`.github/workflows/deploy.yml`). It compresses images, pre-renders both pages so they load fast and Google can read them, writes a share page per blog post, refreshes the sitemap and publishes. Progress is under the **Actions** tab; a run takes about two minutes.
+3. The site is at `https://someshprogarc.github.io/Portfolio/`.
+
+If a build step fails, the site still publishes without that step. With Source set to **Deploy from a branch** instead, the site also works, just without those extras.
 
 ### Use your own domain
 
@@ -58,7 +70,8 @@ Edit the JSON files in `content/` directly on GitHub (pencil icon) and commit. K
    - Four `A` records for `@`: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
    - One `CNAME` record for `www` pointing to `someshprogarc.github.io`
 4. When the check passes, tick **Enforce HTTPS** (it can take up to an hour to appear).
-5. In `admin/config.yml`, change `site_url` and `display_url` to the new address.
+5. In the admin page, set **Profile → Website address** to the new address (for example `https://someshsiddharth.com/`). Links, the sitemap and share previews use it.
+6. In `admin/config.yml`, change `site_url` and `display_url` to the new address.
 
 ## Preview on your computer
 
@@ -70,9 +83,21 @@ python -m http.server 8000
 
 then open `http://localhost:8000`.
 
+## What visitors can do
+
+- **Links for everything:** `index.html#project/<name>`, `tabs.html#writing/<post>`, `tabs.html#notes/<note>`. The Back button closes panels and returns to the list.
+- **Search:** press `Ctrl K` (or `⌘K`, or `/`), or use the search button, to find any project, post, note, certificate or role.
+- **Dark mode:** follows the device setting; the moon/sun button switches it and remembers the choice.
+- **Project panel:** arrow keys or swipe for previous and next, Escape to close.
+- **Blog:** read time, date, previous and next post, Share on LinkedIn and Copy link.
+- **Both layouts** share one header with a One page / Tabs switch.
+
 ## How it is built
 
 - `assets/dc-lite.js`: a small renderer for the design's components (no framework, no build step).
 - `assets/components.js`: the sections exported from the Claude Design canvas. Design changes are made there and exported again; content changes never need this file.
 - `assets/site-data.js`: loads `content/*.json`, fills in numbering, counts and years, and starts the page.
 - `assets/site.css`: base styles and all motion (scroll reveals, hover, load sequence). Motion is off for anyone who has reduced motion turned on.
+- `assets/extras.js` and `assets/ui.css`: header, search, dark mode, phone layout, loading screen.
+- `assets/fonts/`: Geist and Geist Mono, served from the site itself (SIL Open Font License).
+- `tools/build_site.py`: the publish step run by GitHub Actions.

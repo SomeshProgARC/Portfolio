@@ -4,6 +4,8 @@ backend:
   name: github
   repo: SomeshProgARC/Portfolio
   branch: main
+  # One-click "Sign In with GitHub": deploy the free sveltia-cms-auth worker (see README), then uncomment:
+  # base_url: https://sveltia-cms-auth.YOUR-NAME.workers.dev
 media_folder: images/uploads
 public_folder: /images/uploads
 site_url: https://someshprogarc.github.io/Portfolio/
@@ -25,7 +27,7 @@ collections:
             widget: list
             summary: "{{fields.title}} · {{fields.sector}}"
             fields:
-              - { name: title, label: Title, widget: string }
+              - { name: title, label: Title, widget: string, hint: "The title also becomes the project's link, so keep it unique." }
               - name: cat
                 label: Category
                 widget: select
@@ -72,6 +74,11 @@ collections:
                   - { label: "Node graph", value: "nodes" }
                   - { label: "MCP bridge", value: "bridge" }
                   - { label: "Audio wave", value: "wave" }
+              - name: gallery
+                label: "More images (optional, shown in the project panel)"
+                widget: list
+                required: false
+                field: { name: image, label: Image, widget: image }
               - name: details
                 label: "What I did"
                 widget: list
@@ -122,8 +129,8 @@ collections:
                 widget: select
                 default: Certification
                 options: [Certification, Course, Membership, Exam attempted]
-              - { name: date, label: "Date shown (e.g. Nov 2026)", widget: string }
-              - { name: key, label: "Sort date (YYYY-MM)", widget: string, required: false, hint: "Leave empty to work it out from the date above." }
+              - { name: date, label: "Date shown (e.g. Nov 2026)", widget: string, pattern: ['(\d{4}|Current|Present)', 'Include a year, for example Nov 2026'] }
+              - { name: key, label: "Sort date (YYYY-MM)", widget: string, required: false, hint: "Leave empty to work it out from the date above.", pattern: ['^(\d{4}(-\d{2}(-\d{2})?)?)?$', 'Use YYYY-MM, for example 2026-11'] }
               - { name: idLabel, label: "Label for the ID row", widget: string, default: ID, required: false, hint: "ID, Score, Badge…" }
               - { name: cid, label: "Credential ID", widget: string, required: false }
               - { name: skills, label: Skills, widget: string, required: false }
@@ -248,6 +255,7 @@ collections:
         label: "Profile, about and contact"
         file: content/site.json
         fields:
+          - { name: siteUrl, label: "Website address (with https:// and a / at the end)", widget: string, pattern: ['^https://.+/$', 'For example https://someshsiddharth.com/'] }
           - { name: name, label: "Full name", widget: string }
           - { name: shortName, label: "Short name (used for the giant footer mark)", widget: string }
           - { name: wordmark, label: "Big word on the home page", widget: string }
@@ -260,11 +268,11 @@ collections:
           - { name: coordinates, label: Coordinates, widget: string, required: false }
           - { name: timezone, label: "Time zone for the clock", widget: string, default: Asia/Kolkata }
           - { name: timezoneLabel, label: "Time zone label", widget: string, default: IST }
-          - { name: phone, label: Phone, widget: string }
-          - { name: email, label: "Email (optional; adds an email card)", widget: string, required: false }
-          - { name: linkedin, label: "LinkedIn URL", widget: string }
+          - { name: phone, label: Phone, widget: string, pattern: ['^\+?[\d\s-]{8,}$', 'Digits, spaces and an optional + only'] }
+          - { name: email, label: "Email (optional; adds an email card)", widget: string, required: false, pattern: ['^$|^[^@\s]+@[^@\s]+\.[^@\s]+$', 'Enter a valid email address'] }
+          - { name: linkedin, label: "LinkedIn URL", widget: string, pattern: ['^https://', 'Start with https://'] }
           - { name: linkedinHandle, label: "LinkedIn name shown", widget: string }
-          - { name: github, label: "GitHub URL", widget: string }
+          - { name: github, label: "GitHub URL", widget: string, pattern: ['^https://', 'Start with https://'] }
           - { name: githubHandle, label: "GitHub name shown", widget: string }
           - { name: ticker, label: "Scrolling band words", widget: list, field: { name: word, label: Word, widget: string } }
           - name: about
