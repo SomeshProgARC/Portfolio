@@ -1,0 +1,82 @@
+dc-host{display:contents}
+body{margin:0;background:var(--paper, #f4f4f2)}
+a{color:inherit}a:hover{opacity:.72}button{font:inherit;color:inherit;cursor:pointer}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+@keyframes rise{from{transform:translateY(24%)}to{transform:none}}@keyframes tick{to{transform:translateX(-50%)}}@keyframes pulse{50%{opacity:.3}}
+.rise{animation:rise 1.2s cubic-bezier(.2,.7,.1,1) both}.tick{animation:tick 48s linear infinite}.pulse{animation:pulse 2.2s ease-in-out infinite}
+.mut{color:var(--mut, #5f5f5c)}.card{position:relative}.img{transition:transform .7s cubic-bezier(.2,.7,.1,1)}.card:hover .img{transform:scale(1.035)}
+.stretch::after{content:"";position:absolute;inset:0}
+.cap{transition:background .3s,color .3s}.cap:hover{background:var(--ink, #0b0b0b);color:var(--paper, #f4f4f2)}.cap:hover .mut{color:var(--ondeep-mut2, #b9b9b5)}
+.lrow{position:relative;transition:background .2s}.lrow:hover{background:var(--hover, #e9e9e6)}
+.lrow .thumb{opacity:0;transform:translateY(-50%) scale(.94);transition:opacity .25s,transform .4s cubic-bezier(.2,.7,.1,1);pointer-events:none}.lrow:hover .thumb{opacity:1;transform:translateY(-50%) scale(1)}
+.ul{text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .35s}.ul:hover{background-size:100% 1px;opacity:1}
+.pill:hover{background:#ffffff!important;color:var(--ink, #0b0b0b)!important;opacity:1}
+@media (max-width:760px){.lrow .thumb{display:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media (max-width:700px){.hide-sm{display:none!important}}
+/* ---------- motion ---------- */
+:root{--ez:cubic-bezier(.2,.7,.1,1)}
+::selection{background:var(--btn,#1740c9);color:#ffffff}
+.oc{overflow:hidden}@supports (overflow:clip){.oc{overflow:clip!important}}
+.prog{position:fixed;top:0;left:0;right:0;height:3px;z-index:80;background:var(--btn,#1740c9);transform:scaleX(0);transform-origin:0 50%;pointer-events:none}
+@keyframes rv{from{opacity:0;transform:translate3d(0,56px,0)}to{opacity:1;transform:none}}
+@keyframes big{from{opacity:0;transform:translate3d(0,96px,0)}to{opacity:1;transform:none}}
+@keyframes mh{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes cur{from{clip-path:inset(34% 0 0 0 round 16px);transform:scale(1.1)}to{clip-path:inset(0 0 0 0 round 16px);transform:none}}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes dfade{from{opacity:0}to{opacity:1}}
+@keyframes prog{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes par{to{translate:0 -20%}}
+@keyframes par2{to{translate:0 16%}}
+@keyframes hin{from{opacity:0;transform:translate3d(0,32px,0)}to{opacity:1;transform:none}}
+@keyframes hdown{from{opacity:0;transform:translate3d(0,-16px,0)}to{opacity:1;transform:none}}
+@keyframes hside{from{opacity:0;transform:translate3d(48px,0,0)}to{opacity:1;transform:none}}
+@keyframes hbg{from{opacity:0;transform:scale(1.08)}to{opacity:1;transform:none}}
+@keyframes tabin{from{opacity:0;transform:translate3d(0,24px,0)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:no-preference){
+html{scroll-behavior:smooth}
+/* load sequence */
+.hn a,.hn>span{animation:hdown .9s var(--ez) .1s both}
+.hn>:nth-child(4){animation-delay:.16s}.hn>:nth-child(5){animation-delay:.22s}.hn>:nth-child(6){animation-delay:.28s}.hn>:nth-child(7){animation-delay:.34s}.hn>:nth-child(8){animation-delay:.4s}
+.hin{animation:hin 1.1s var(--ez) .45s both}.hin.d3{animation-delay:.6s}
+.hside{animation:hside 1.2s var(--ez) .55s both}
+.hsil{animation:hbg 2.4s var(--ez) both}
+.hfade{animation:dfade 1s ease .9s both}
+.tick:hover{animation-play-state:paused}
+.tabin{animation:tabin .7s var(--ez) both}
+.tabin h1{animation:hin 1s var(--ez) .05s both}
+.mfade{animation:dfade .4s ease both}
+.mnav a{animation:hin .8s var(--ez) both}
+.mnav a:nth-child(2){animation-delay:.04s}.mnav a:nth-child(3){animation-delay:.08s}.mnav a:nth-child(4){animation-delay:.12s}.mnav a:nth-child(5){animation-delay:.16s}.mnav a:nth-child(6){animation-delay:.2s}.mnav a:nth-child(7){animation-delay:.24s}
+/* mount: filters, sort, view toggles, accordions, panels */
+.pop,.lift{transition:opacity .7s var(--ez),translate .6s var(--ez),box-shadow .6s var(--ez),background-color .3s,color .3s,border-color .3s}
+@starting-style{.pop{opacity:0;translate:0 18px}}
+.fade{transition:opacity .5s var(--ez)}
+@starting-style{.fade{opacity:0}}
+.slide{transition:translate .7s var(--ez)}
+@starting-style{.slide{translate:100% 0}}
+/* hover and press */
+.lift:hover{translate:0 -6px;box-shadow:0 26px 50px -30px rgba(11,11,11,.5)}
+a{transition:opacity .3s,color .3s,background-color .3s}
+.ul{transition:background-size .45s var(--ez),opacity .3s,color .3s}
+button{transition:background-color .3s,color .3s,border-color .3s,opacity .3s,scale .2s var(--ez)}
+button:active,.pill:active{scale:.97}
+.pill{transition:background-color .3s,color .3s,scale .2s var(--ez)}
+.arw{transition:translate .4s var(--ez)}
+a:hover .arw,button:hover .arw,.card:hover .arw,.lrow:hover .arw{translate:3px -3px}
+.img{transition:transform .9s var(--ez)}
+/* scroll */
+@supports (animation-timeline:view()){
+.prog{animation:prog linear both;animation-timeline:scroll(root)}
+.rv{animation:rv linear both;animation-timeline:view();animation-range:entry 0% entry 340px}
+.rv.s:nth-child(4n+2){animation-range:entry 30px entry 380px}.rv.s:nth-child(4n+3){animation-range:entry 60px entry 420px}.rv.s:nth-child(4n+4){animation-range:entry 90px entry 460px}
+.big{animation:big linear both;animation-timeline:view();animation-range:entry 0% entry 440px}
+.mh{animation:mh linear both;animation-timeline:view();animation-range:entry 0% entry 360px}
+.cur{animation:cur linear both;animation-timeline:view();animation-range:entry 0% entry 560px}
+.vt{view-timeline:--c block}
+.dg [pathLength]{stroke-dasharray:1;animation:draw linear both;animation-timeline:--c;animation-range:entry 60px entry 720px}
+.dg text,.dg :is(rect,path,polygon,polyline,circle,ellipse,line):not([pathLength]){animation:dfade linear both;animation-timeline:--c;animation-range:entry 240px entry 760px}
+.hpar{animation:rise 1.2s var(--ez) both,par linear both;animation-timeline:auto,scroll(root);animation-range:normal,0px 1000px}
+.hsil{animation:hbg 2.4s var(--ez) both,par2 linear both;animation-timeline:auto,scroll(root);animation-range:normal,0px 1000px}
+}
+}

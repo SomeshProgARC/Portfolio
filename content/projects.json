@@ -1,0 +1,782 @@
+{
+  "projects": [
+    {
+      "title": "Sakra World Hospital",
+      "cat": "health",
+      "featured": true,
+      "sector": "Healthcare",
+      "place": "Bengaluru, India",
+      "firm": "WAL·L",
+      "summary": "A federated Revit setup for a multi-block hospital, with every door on one master list and one naming convention across the models.",
+      "image": "",
+      "kind": "plan",
+      "details": [
+        "Architecture split into three volumes: basements 1 to 3, levels 0 to 5, and levels 6 to 11 with the mumty.",
+        "Separate facade, structure, core, LINAC, nuclear medicine and vehicle ramp models.",
+        "Door tags built from material, size number and height letter, so identical doors always share one tag.",
+        "Type names follow Role, Element, Function, Material, Grade and Thickness, with concrete grades from the structural design basis.",
+        "81 isolated footing types generated from a type catalogue."
+      ],
+      "facts": [
+        {
+          "label": "Stage",
+          "value": "Design development"
+        },
+        {
+          "label": "Role",
+          "value": "BIM Architect and Coordinator"
+        },
+        {
+          "label": "Tools",
+          "value": "Revit 2027, Dynamo, pyRevit"
+        }
+      ]
+    },
+    {
+      "title": "MHPL Phase 1C",
+      "cat": "health",
+      "featured": true,
+      "sector": "Healthcare",
+      "place": "India",
+      "firm": "WAL·L",
+      "summary": "A master door schedule system for a hospital phase, from fire ratings to an interactive tool the team uses to check openings.",
+      "image": "",
+      "kind": "door",
+      "details": [
+        "Door families WD1 to WD14, plus fire, metal, lead-lined and shaft door sets.",
+        "Fire ratings to NBC 2016 and IS 3614.",
+        "Interactive door tool with inline editing, an opening calculator and CSV and JSON export.",
+        "12 colour-coded shaft tag families and AMSL elevation checks.",
+        "Resolved the 150 mm level change between B1 and the corridor, and column hatch display in plan."
+      ],
+      "facts": [
+        {
+          "label": "Role",
+          "value": "BIM Architect and Coordinator"
+        },
+        {
+          "label": "Standards",
+          "value": "NBC 2016, IS 3614"
+        },
+        {
+          "label": "Tools",
+          "value": "Revit, Dynamo, HTML"
+        }
+      ]
+    },
+    {
+      "title": "Visualisation models for HKS and LPA",
+      "cat": "health",
+      "featured": false,
+      "sector": "Resorts and hospitals",
+      "place": "Dubai and Irvine, USA",
+      "firm": "FiveD",
+      "summary": "Detailed 3D models for on-site visualisation teams, on resort and hospital projects including LPA work for Hoag.",
+      "image": "",
+      "kind": "render",
+      "details": [
+        "3D models with textures and UV mapping, ready for rendering.",
+        "Built for the visualisation teams on site."
+      ],
+      "facts": [
+        {
+          "label": "Period",
+          "value": "2022 to 2025"
+        },
+        {
+          "label": "Tools",
+          "value": "Rhino 3D, Enscape"
+        }
+      ]
+    },
+    {
+      "title": "PHL data centre campus",
+      "cat": "data",
+      "featured": true,
+      "sector": "Hyperscale data centre",
+      "place": "Philadelphia, USA",
+      "firm": "FiveD",
+      "summary": "A data centre campus taken from schematic design through design development to 100% permit construction drawings, interiors and exteriors included.",
+      "image": "",
+      "kind": "rack",
+      "details": [
+        "Worked on every stage, from schematic design to 100% permit drawings.",
+        "Interior and exterior design carried in the Revit model.",
+        "Client interaction and consultant coordination throughout.",
+        "Modelled in Revit and coordinated in Navisworks."
+      ],
+      "facts": [
+        {
+          "label": "Stages",
+          "value": "SD, DD, CD to 100% permit"
+        },
+        {
+          "label": "Role",
+          "value": "Architect"
+        },
+        {
+          "label": "Tools",
+          "value": "Revit, Navisworks"
+        }
+      ]
+    },
+    {
+      "title": "More hyperscale data centres",
+      "cat": "data",
+      "featured": false,
+      "sector": "Hyperscale data centres",
+      "place": "USA",
+      "firm": "FiveD",
+      "summary": "BIM delivery across more than 12 hyperscale facilities in all, including the BWI campus, for HKS and LPA.",
+      "image": "",
+      "kind": "rack",
+      "details": [
+        "Revit models and drawing sets across the facilities.",
+        "Project drawings and model data stay private."
+      ],
+      "facts": [
+        {
+          "label": "Scale",
+          "value": "12+ facilities"
+        },
+        {
+          "label": "Period",
+          "value": "2022 to 2025"
+        },
+        {
+          "label": "Tools",
+          "value": "Revit, Navisworks"
+        }
+      ]
+    },
+    {
+      "title": "Jabal Al-Lith master plan",
+      "cat": "arch",
+      "featured": false,
+      "sector": "Island master plan",
+      "place": "Red Sea, Saudi Arabia",
+      "firm": "FiveD",
+      "summary": "Designing an entire island with the team on site: villas, apartment blocks, hotels, roads and the beachfront.",
+      "image": "",
+      "kind": "island",
+      "details": [
+        "Building typologies for villas and their interiors, apartment blocks and hotels.",
+        "The road layout across the island.",
+        "The beachfront and other amenities.",
+        "Fast-paced work to strict deadlines."
+      ],
+      "facts": [
+        {
+          "label": "Period",
+          "value": "2022 to 2025"
+        },
+        {
+          "label": "Tools",
+          "value": "Rhino 3D, Enscape, AutoCAD"
+        }
+      ]
+    },
+    {
+      "title": "KAFD",
+      "cat": "arch",
+      "featured": false,
+      "sector": "Commercial",
+      "place": "Riyadh, Saudi Arabia",
+      "firm": "FiveD",
+      "summary": "BIM delivery for a commercial project in the King Abdullah Financial District.",
+      "image": "",
+      "kind": "tower",
+      "details": [],
+      "facts": [
+        {
+          "label": "Period",
+          "value": "2022 to 2025"
+        },
+        {
+          "label": "Tools",
+          "value": "Revit"
+        }
+      ]
+    },
+    {
+      "title": "Al Wadi",
+      "cat": "arch",
+      "featured": false,
+      "sector": "Commercial",
+      "place": "Saudi Arabia",
+      "firm": "FiveD",
+      "summary": "BIM delivery for a commercial development.",
+      "image": "",
+      "kind": "low",
+      "details": [],
+      "facts": [
+        {
+          "label": "Period",
+          "value": "2022 to 2025"
+        },
+        {
+          "label": "Tools",
+          "value": "Revit"
+        }
+      ]
+    },
+    {
+      "title": "Commercial building and interiors",
+      "cat": "arch",
+      "featured": false,
+      "sector": "Architecture practice",
+      "place": "India",
+      "firm": "Aestom Architects",
+      "summary": "Commercial building design and planning, from the client pitch to site supervision.",
+      "image": "",
+      "kind": "low",
+      "details": [
+        "Interior design, stilt parking, facade and terrace design.",
+        "Client pitches, contract signing and negotiation.",
+        "Electrical and construction drawings, 3D rendering and visualisation.",
+        "Site supervision and work overview."
+      ],
+      "facts": [
+        {
+          "label": "Period",
+          "value": "2021"
+        },
+        {
+          "label": "Role",
+          "value": "Architect"
+        },
+        {
+          "label": "Tools",
+          "value": "AutoCAD, SketchUp, Lumion, Photoshop"
+        }
+      ]
+    },
+    {
+      "title": "Offices and residences",
+      "cat": "arch",
+      "featured": false,
+      "sector": "Architecture practice",
+      "place": "India",
+      "firm": "Shobha Buildtech",
+      "summary": "Office and residence design and planning, my first role in practice.",
+      "image": "",
+      "kind": "tower",
+      "details": [
+        "Interior space planning and facade design.",
+        "Electrical and construction drawings.",
+        "3D rendering and visualisation."
+      ],
+      "facts": [
+        {
+          "label": "Period",
+          "value": "2018 to 2019"
+        },
+        {
+          "label": "Role",
+          "value": "Junior Architect"
+        },
+        {
+          "label": "Tools",
+          "value": "AutoCAD, SketchUp, Lumion, Photoshop"
+        }
+      ]
+    },
+    {
+      "title": "School district master plans",
+      "cat": "edu",
+      "featured": false,
+      "sector": "Education",
+      "place": "California, USA",
+      "firm": "FiveD",
+      "summary": "Existing layouts and proposed master plans for several California school districts, worked through with stakeholders, for LPA.",
+      "image": "",
+      "kind": "site",
+      "details": [
+        "Existing plan layouts drawn up for each district.",
+        "New layouts proposed with stakeholders, from concept to schematic design.",
+        "Client interaction and consultant coordination.",
+        "QA/QC for the team, kept on a shared Miro board."
+      ],
+      "facts": [
+        {
+          "label": "Stages",
+          "value": "Concept to schematic design"
+        },
+        {
+          "label": "Client architect",
+          "value": "LPA"
+        },
+        {
+          "label": "Tools",
+          "value": "Revit, Illustrator, InDesign"
+        }
+      ]
+    },
+    {
+      "title": "Master plan cost dashboards",
+      "cat": "edu",
+      "featured": false,
+      "sector": "Education",
+      "place": "California, USA",
+      "firm": "FiveD",
+      "summary": "Power BI reports built from the master plan data, with a voting feature for stakeholders.",
+      "image": "",
+      "kind": "chart",
+      "details": [
+        "Fed by the schematic design data.",
+        "Built for LPA district master plans, including Woodland.",
+        "Stakeholders vote on options inside the dashboard."
+      ],
+      "facts": [
+        {
+          "label": "Tools",
+          "value": "Power BI"
+        }
+      ]
+    },
+    {
+      "title": "School gym renovations",
+      "cat": "edu",
+      "featured": false,
+      "sector": "Existing buildings",
+      "place": "Orange County, USA",
+      "firm": "FiveD",
+      "summary": "Digital twins of old school buildings rebuilt from hand-drawn blueprints, then gym interiors renovated.",
+      "image": "",
+      "kind": "court",
+      "details": [
+        "Analysed hand-drawn blueprints of old schools in California counties.",
+        "Recreated the buildings in Revit and resolved irregularities in the old documents.",
+        "Renovation design for the gym interiors."
+      ],
+      "facts": [
+        {
+          "label": "Period",
+          "value": "2022 to 2025"
+        },
+        {
+          "label": "Tools",
+          "value": "Revit, Bluebeam"
+        }
+      ]
+    },
+    {
+      "title": "WeZig Building",
+      "cat": "study",
+      "featured": true,
+      "sector": "Final master project",
+      "place": "Universitat de Barcelona",
+      "firm": "Zigurat",
+      "summary": "A six-person team taking one building from BIM execution plan to handover under ISO 19650, across stages B1 to B4.",
+      "image": "",
+      "kind": "iso",
+      "details": [
+        "Selected by the faculty as an Outstanding Final Master’s Project in the 2025/2026 programme, mentored by Rogério Lima.",
+        "A full common data environment: work in progress, shared, published and archive, with a project naming code.",
+        "My parts covered BIM management, 4D/5D, visualisation and facilities management.",
+        "I built the group carbon analysis and cost estimation tools.",
+        "I prepared COBie for HVAC plant and lighting.",
+        "The team ran clash detection in three phases with BCF and Excel issue reports."
+      ],
+      "facts": [
+        {
+          "label": "Award",
+          "value": "Outstanding Final Master’s Project"
+        },
+        {
+          "label": "Team",
+          "value": "Group 04, six members"
+        },
+        {
+          "label": "Standards",
+          "value": "ISO 19650, Uniclass 2015"
+        },
+        {
+          "label": "Tools",
+          "value": "Revit, ArchiCAD, Navisworks, Synchro, ACC"
+        }
+      ]
+    },
+    {
+      "title": "WZB construction sequence",
+      "cat": "study",
+      "featured": false,
+      "sector": "4D BIM",
+      "place": "Universitat de Barcelona",
+      "firm": "Zigurat",
+      "summary": "The WZB model linked to its construction programme in Synchro Pro.",
+      "image": "",
+      "kind": "gantt",
+      "details": [
+        "Basement to level 11, about 781 working days.",
+        "Fixed logic cycles and set up auto-matching from IFC.",
+        "Audited and corrected 208 tasks in the MS Project XML."
+      ],
+      "facts": [
+        {
+          "label": "Tools",
+          "value": "Synchro Pro, MS Project"
+        }
+      ]
+    },
+    {
+      "title": "COBie handover data",
+      "cat": "study",
+      "featured": false,
+      "sector": "Asset data",
+      "place": "Universitat de Barcelona",
+      "firm": "Zigurat",
+      "summary": "COBie for HVAC plant and lighting, ready for facilities management.",
+      "image": "",
+      "kind": "table",
+      "details": [
+        "AHUs, FCUs, control valves and lighting fixtures with Uniclass 2015 codes.",
+        "Maintenance intervals and replacement requirements on every type.",
+        "Validated through the full chain: contact, facility, floor, space, type and component."
+      ],
+      "facts": [
+        {
+          "label": "Standard",
+          "value": "COBie, Uniclass 2015"
+        },
+        {
+          "label": "Tools",
+          "value": "Revit, Excel"
+        }
+      ]
+    },
+    {
+      "title": "Family and asset naming system",
+      "cat": "study",
+      "featured": false,
+      "sector": "Standards",
+      "place": "Universitat de Barcelona",
+      "firm": "Zigurat",
+      "summary": "A three-layer naming system that carries from family name to COBie component.",
+      "image": "",
+      "kind": "table",
+      "details": [
+        "Family name, type name and instance tag, each with its own rule.",
+        "The instance tag becomes the COBie component name."
+      ],
+      "facts": [
+        {
+          "label": "Standard",
+          "value": "ISO 19650"
+        }
+      ]
+    },
+    {
+      "title": "BIM-based digital twin",
+      "cat": "study",
+      "featured": false,
+      "sector": "Research",
+      "place": "Universitat de Barcelona",
+      "firm": "Zigurat",
+      "summary": "Master thesis: a digital twin framework for buildings using IFC and ISO 19650.",
+      "image": "",
+      "kind": "iso",
+      "details": [
+        "Piloted with Revit and Power BI.",
+        "Validated with simulated IoT data."
+      ],
+      "facts": [
+        {
+          "label": "Tools",
+          "value": "Revit, Power BI, IFC"
+        }
+      ]
+    },
+    {
+      "title": "Housing for fishing communities",
+      "cat": "research",
+      "featured": false,
+      "sector": "B.Arch dissertation",
+      "place": "Coastal India",
+      "firm": "Amity University",
+      "summary": "How Coastal Regulation Zone rules shape housing and settlement for fishing communities on the Indian coast.",
+      "image": "",
+      "kind": "island",
+      "details": [
+        "Studied how CRZ categories restrict building and growth in the intertidal and land zones.",
+        "Looked at community institutions and traditional ways of managing shared resources.",
+        "Planned the settlement around the social life of a fishing village."
+      ],
+      "facts": [
+        {
+          "label": "Period",
+          "value": "July to December 2021"
+        }
+      ]
+    },
+    {
+      "title": "Space syntax in unplanned settlements",
+      "cat": "research",
+      "featured": false,
+      "sector": "Research paper",
+      "place": "India",
+      "firm": "Amity University",
+      "summary": "How the layout of circulation space influences where businesses locate in an unplanned settlement, using space syntax analysis.",
+      "image": "",
+      "kind": "syntax",
+      "details": [
+        "A configurational approach to analytical urban design.",
+        "Links the configuration of space with behaviour and quality of life."
+      ],
+      "facts": [
+        {
+          "label": "Period",
+          "value": "2020 to 2021"
+        },
+        {
+          "label": "DOI",
+          "value": "10.13140/RG.2.2.29990.86085"
+        }
+      ]
+    },
+    {
+      "title": "Architectural supergraphics",
+      "cat": "research",
+      "featured": false,
+      "sector": "Research paper",
+      "place": "India",
+      "firm": "Amity University",
+      "summary": "Supergraphics in architectural identity design, focusing on how they integrate with space.",
+      "image": "",
+      "kind": "graphic",
+      "details": [],
+      "facts": [
+        {
+          "label": "Period",
+          "value": "2019"
+        }
+      ]
+    },
+    {
+      "title": "XIP",
+      "cat": "code",
+      "featured": true,
+      "sector": "Desktop app",
+      "place": "Windows",
+      "firm": "Personal",
+      "summary": "An IFC and BCF viewer for model coordination, with its own Direct3D renderer.",
+      "image": "",
+      "kind": "app",
+      "details": [
+        "C# and WinUI 3 on .NET 10, with a Direct3D 11 renderer and HLSL shaders.",
+        "Federation, sections, hide and isolate, saved views and session tabs.",
+        "BCF 2.1 and 3.0 import and export, with issue mapping and validation.",
+        "A properties pane modelled on Revit and a model tree on the standard IFC info view.",
+        "Graphite dark and light themes, and a ribbon where add-ins appear as tabs."
+      ],
+      "facts": [
+        {
+          "label": "Status",
+          "value": "Alpha, in development"
+        },
+        {
+          "label": "Stack",
+          "value": "C#, WinUI 3, Direct3D 11"
+        }
+      ]
+    },
+    {
+      "title": "Nexa IFC Studio",
+      "cat": "code",
+      "featured": false,
+      "sector": "IFC app",
+      "place": "Windows",
+      "firm": "NexaBIM",
+      "summary": "Cost, carbon and clash checks that work on any IFC file, federated models included.",
+      "image": "",
+      "kind": "chart",
+      "details": [
+        "5D cost analysis from IFC quantities.",
+        "A1 to A3 embodied carbon using the ICE database.",
+        "Rule-based clash detection with BCF and Excel reports.",
+        "Tested on the real WZB IFC files."
+      ],
+      "facts": [
+        {
+          "label": "Status",
+          "value": "In development"
+        }
+      ]
+    },
+    {
+      "title": "XIP Docu",
+      "cat": "code",
+      "featured": false,
+      "sector": "Desktop app",
+      "place": "Windows",
+      "firm": "Personal",
+      "summary": "A PDF reader and writer built as a companion to XIP.",
+      "image": "",
+      "kind": "pdf",
+      "details": [
+        "A separate app, planned to link with XIP issues."
+      ],
+      "facts": [
+        {
+          "label": "Status",
+          "value": "In development"
+        }
+      ]
+    },
+    {
+      "title": "IFC Schema Doctor",
+      "cat": "code",
+      "featured": false,
+      "sector": "Revit add-in",
+      "place": "Revit",
+      "firm": "NexaBIM",
+      "summary": "Audits and corrects IFC mapping inside Revit.",
+      "image": "",
+      "kind": "check",
+      "details": [
+        "Schema-driven validation with a correction engine.",
+        "Round-trip Excel and CSV editing.",
+        "Modeless WPF dialog."
+      ],
+      "facts": [
+        {
+          "label": "Revit",
+          "value": "2025, 2026, 2027"
+        },
+        {
+          "label": "Stack",
+          "value": "C#, WPF"
+        }
+      ]
+    },
+    {
+      "title": "pyZuip",
+      "cat": "code",
+      "featured": false,
+      "sector": "pyRevit suite",
+      "place": "Revit",
+      "firm": "Personal",
+      "summary": "A room management suite for Revit.",
+      "image": "",
+      "kind": "plan",
+      "details": [
+        "Four tools merged so far.",
+        "Runs on IronPython and stays CPython compatible."
+      ],
+      "facts": [
+        {
+          "label": "Stack",
+          "value": "pyRevit, Python"
+        }
+      ]
+    },
+    {
+      "title": "RevitXcelerate",
+      "cat": "code",
+      "featured": false,
+      "sector": "Revit add-in",
+      "place": "Revit",
+      "firm": "Personal",
+      "summary": "A C# ribbon add-in for Revit.",
+      "image": "",
+      "kind": "ribbon",
+      "details": [],
+      "facts": [
+        {
+          "label": "Stack",
+          "value": "C#"
+        }
+      ]
+    },
+    {
+      "title": "GBIM1125-G04 ribbon",
+      "cat": "code",
+      "featured": false,
+      "sector": "Revit add-in",
+      "place": "Revit",
+      "firm": "Zigurat",
+      "summary": "A multi-version Revit ribbon for our master group.",
+      "image": "",
+      "kind": "ribbon",
+      "details": [
+        "Carbon analysis and cost estimation tools.",
+        "An updated InterEngine tool.",
+        "Colour-coded panels and dropdowns, built to hold more tools."
+      ],
+      "facts": [
+        {
+          "label": "Stack",
+          "value": "C#"
+        }
+      ]
+    },
+    {
+      "title": "Revit MCP",
+      "cat": "code",
+      "featured": false,
+      "sector": "AI and Revit",
+      "place": "Revit",
+      "firm": "Personal",
+      "summary": "My own add-in and bridge that let AI assistants work inside Revit.",
+      "image": "",
+      "kind": "bridge",
+      "details": [
+        "C# add-in with a Node bridge.",
+        "Write tools for floors, roofs, doors and windows.",
+        "Running on Revit 2027.4."
+      ],
+      "facts": [
+        {
+          "label": "Stack",
+          "value": "C#, Node"
+        }
+      ]
+    },
+    {
+      "title": "Automation scripts",
+      "cat": "code",
+      "featured": false,
+      "sector": "Revit and Dynamo",
+      "place": "Revit",
+      "firm": "WAL·L",
+      "summary": "Scripts that take repeated modelling work off the team.",
+      "image": "",
+      "kind": "nodes",
+      "details": [
+        "MEP penetration openings with phase filters, workset checks and batch transactions.",
+        "Room finish walls along room boundaries.",
+        "Detail and model lines converted to walls.",
+        "Floor boundaries from selected structural members.",
+        "Concrete upstand automation."
+      ],
+      "facts": [
+        {
+          "label": "Tools",
+          "value": "Dynamo, Python, Revit API"
+        }
+      ]
+    },
+    {
+      "title": "Wisp",
+      "cat": "code",
+      "featured": false,
+      "sector": "Utility",
+      "place": "Windows",
+      "firm": "Personal",
+      "summary": "Turns a 90-minute screen recording into one MP4 under 200 MB, with subtitles built in.",
+      "image": "",
+      "kind": "wave",
+      "details": [
+        "Whisper generates the subtitles.",
+        "H.265 video at 145 kbps with 128 kbps AAC audio.",
+        "One installer sets up Python, FFmpeg and Whisper."
+      ],
+      "facts": [
+        {
+          "label": "Stack",
+          "value": "Python, FFmpeg, Whisper"
+        }
+      ]
+    }
+  ]
+}

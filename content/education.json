@@ -1,0 +1,68 @@
+{
+  "stats": [
+    {
+      "n": "MSc",
+      "text": "Highest degree, finishing December 2026"
+    },
+    {
+      "n": "3",
+      "text": "Research outputs: a dissertation and two papers"
+    },
+    {
+      "n": "1",
+      "text": "Award: Outstanding Final Master's Project"
+    }
+  ],
+  "degrees": [
+    {
+      "level": "Master",
+      "status": "Ongoing",
+      "prog": "Master's in Global BIM Management (MSc)",
+      "school": "ZIGURAT Institute of Technology",
+      "aff": "Universitat de Barcelona",
+      "period": "Nov 2025 – Dec 2026",
+      "duration": "1 yr 2 mo",
+      "items": [
+        {
+          "label": "Award",
+          "value": "Outstanding Final Master's Project, WeZig Building (Group 04)"
+        },
+        {
+          "label": "Final project",
+          "value": "WeZig Building: ISO 19650 delivery from BEP to handover, stages B1 to B4"
+        },
+        {
+          "label": "Thesis",
+          "value": "A BIM-Based Digital Twin Framework for Buildings Using IFC and ISO 19650: A Pilot Study with Revit and Power BI"
+        },
+        {
+          "label": "Coursework",
+          "value": "Revit architecture, structure and MEP; ArchiCAD; Dynamo; 4D in Synchro; COBie and asset data; clash detection; photogrammetry"
+        }
+      ]
+    },
+    {
+      "level": "Bachelor",
+      "status": "Completed",
+      "prog": "Bachelor of Architecture (B.Arch)",
+      "school": "Amity University",
+      "aff": "Noida",
+      "period": "2015 – 2020",
+      "duration": "5 yr",
+      "items": [
+        {
+          "label": "Dissertation",
+          "value": "Housing for fishing communities in coastal India under Coastal Regulation Zone rules (2021)"
+        },
+        {
+          "label": "Paper",
+          "value": "Influence of circulation space configuration on the location of economic enterprises in an unplanned settlement, using space syntax (DOI 10.13140/RG.2.2.29990.86085)"
+        },
+        {
+          "label": "Paper",
+          "value": "Architectural supergraphics in identity design, focusing on spatial integration (2019)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "items": [
+    {
+      "title": "Navisworks power-user masterclass",
+      "formats": [
+        "HTML guide"
+      ],
+      "text": "A guide to Navisworks for coordinators who already know the basics."
+    },
+    {
+      "title": "COBie export walkthrough",
+      "formats": [
+        "Guide",
+        "HTML reference"
+      ],
+      "text": "From a Revit mechanical model to COBie: AHU components, Uniclass 2015, the COBie Extension and Model Checker."
+    },
+    {
+      "title": "COBie product data sheet",
+      "formats": [
+        "Excel",
+        "HTML guide"
+      ],
+      "text": "An AHU product data sheet filled from manufacturer data, with a step-by-step guide."
+    },
+    {
+      "title": "Family and asset naming system",
+      "formats": [
+        "Guide"
+      ],
+      "text": "Three layers, from family name to type name to instance tag, carried through to the COBie component name."
+    },
+    {
+      "title": "Interactive door schedule tool",
+      "formats": [
+        "HTML tool"
+      ],
+      "text": "Inline editing, an opening calculator and CSV and JSON export, built for hospital door schedules."
+    },
+    {
+      "title": "CDCP study packs",
+      "formats": [
+        "PDF",
+        "HTML",
+        "PPTX",
+        "MP3"
+      ],
+      "text": "Study material for modules 1 and 2 of the Certified Data Centre Professional course."
+    }
+  ]
+}

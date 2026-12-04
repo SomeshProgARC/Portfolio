@@ -1,0 +1,170 @@
+{
+  "award": {
+    "show": true,
+    "label": "Award · ZIGURAT Institute of Technology · Dec 2026",
+    "title": "Outstanding Final Master’s Project",
+    "text": "The faculty selected our Group 4 project, the WeZig Building, as an Outstanding Final Master’s Project in the 2025/2026 Master’s in Global BIM Management. Six of us shared multidisciplinary coordination, IFC model reviews and COBie checks, mentored by Rogério Lima.",
+    "chips": [
+      "Best FMP Group Badge",
+      "WeZig Building, Group 4"
+    ]
+  },
+  "certificates": [
+    {
+      "title": "Revit 2026, Master's in Global BIM Management",
+      "issuer": "ZIGURAT",
+      "type": "Course",
+      "date": "Nov 2026",
+      "key": "2026-11-06",
+      "idLabel": "ID",
+      "cid": "EM303623099054095946776",
+      "skills": "Revit",
+      "img": "images/certificates/cert-revit-2026.png",
+      "fit": "cert",
+      "note": "Completed 6 November 2026. ZIGURAT is an Autodesk Authorized Academic Partner."
+    },
+    {
+      "title": "SYNCHRO 4D Pro Fundamentals, Part 2",
+      "issuer": "Bentley Systems",
+      "type": "Course",
+      "date": "Nov 2026",
+      "key": "2026-11-14",
+      "idLabel": "ID",
+      "cid": "C553531",
+      "skills": "SYNCHRO 4D Pro, 4D planning",
+      "img": "images/certificates/cert-synchro-p2.png",
+      "fit": "cert",
+      "note": "Model and schedule sync, resource assignments, 3D equipment paths, baselines, keyframes and animation export. 1.00 CEU."
+    },
+    {
+      "title": "SYNCHRO 4D Pro Fundamentals, Part 1",
+      "issuer": "Bentley Systems",
+      "type": "Course",
+      "date": "Nov 2026",
+      "key": "2026-11-13",
+      "idLabel": "ID",
+      "cid": "C553363",
+      "skills": "Synchro, 4D BIM",
+      "img": "images/certificates/cert-synchro-p1.png",
+      "fit": "cert",
+      "note": "Model and schedule imports, linking resources to tasks, appearance profiles for construction sequences. 1.00 CEU."
+    },
+    {
+      "title": "buildingSMART Professional Certification, Entry",
+      "issuer": "buildingSMART",
+      "type": "Certification",
+      "date": "Jan 2026",
+      "key": "2026-01",
+      "idLabel": "ID",
+      "cid": "Badge",
+      "skills": "OpenBIM",
+      "img": "images/certificates/badge-buildingsmart-entry.png",
+      "fit": "badge",
+      "note": "buildingSMART International professional certification, entry level."
+    },
+    {
+      "title": "Level 3 Information Manager, ISO 19650 Expert",
+      "issuer": "Plannerly",
+      "type": "Certification",
+      "date": "Dec 2025",
+      "key": "2025-12-3",
+      "idLabel": "ID",
+      "cid": "#fab1c0dae9bb28b0",
+      "skills": "PIR, tender preparation",
+      "img": "images/certificates/badge-plannerly-l3.png",
+      "fit": "badge",
+      "note": "ISO 19650 information management at expert level."
+    },
+    {
+      "title": "Level 2 Information Manager, Advanced",
+      "issuer": "Plannerly",
+      "type": "Certification",
+      "date": "Dec 2025",
+      "key": "2025-12-2",
+      "idLabel": "ID",
+      "cid": "#ed60f0f86e048106",
+      "skills": "Data validation and QA/QC, AIR",
+      "img": "images/certificates/badge-plannerly-l2.png",
+      "fit": "badge",
+      "note": "Advanced information management workflows."
+    },
+    {
+      "title": "Level 1 Information Manager, Basics",
+      "issuer": "Plannerly",
+      "type": "Certification",
+      "date": "Dec 2025",
+      "key": "2025-12-1",
+      "idLabel": "ID",
+      "cid": "#6443ebf36f2cbd4c",
+      "skills": "BIM, information management",
+      "img": "images/certificates/badge-plannerly-l1.png",
+      "fit": "badge",
+      "note": "Information management following ISO 19650 workflows, using Plannerly."
+    },
+    {
+      "title": "SYNCHRO 4D Pro, Introduction to Construction Planning",
+      "issuer": "Bentley Systems",
+      "type": "Course",
+      "date": "Nov 2025",
+      "key": "2025-11",
+      "idLabel": "ID",
+      "cid": "C344296",
+      "skills": "4D scheduling, model-based scheduling",
+      "img": "images/certificates/cert-synchro-intro.png",
+      "fit": "cert",
+      "note": "Certificate of accomplishment. 0.75 CEU."
+    },
+    {
+      "title": "Power BI Essential Training",
+      "issuer": "LinkedIn Learning",
+      "type": "Course",
+      "date": "Aug 2022",
+      "key": "2022-08",
+      "idLabel": "ID",
+      "cid": "LinkedIn",
+      "skills": "Power BI",
+      "img": "",
+      "fit": "cert",
+      "note": ""
+    },
+    {
+      "title": "Introducing Rhino 7",
+      "issuer": "LinkedIn Learning",
+      "type": "Course",
+      "date": "May 2022",
+      "key": "2022-05",
+      "idLabel": "ID",
+      "cid": "LinkedIn",
+      "skills": "3D modelling",
+      "img": "",
+      "fit": "cert",
+      "note": ""
+    },
+    {
+      "title": "CDCP, Certified Data Centre Professional",
+      "issuer": "EPI",
+      "type": "Exam attempted",
+      "date": "Jun 2026",
+      "key": "2026-06",
+      "idLabel": "Score",
+      "cid": "65%, exam attempted",
+      "skills": "Data centres",
+      "img": "",
+      "fit": "cert",
+      "note": "EPI training May 2026, exam attempted June 2026."
+    },
+    {
+      "title": "CIAT Student Member",
+      "issuer": "CIAT",
+      "type": "Membership",
+      "date": "Current",
+      "key": "9999",
+      "idLabel": "ID",
+      "cid": "Working towards MCIAT",
+      "skills": "Architectural technology",
+      "img": "",
+      "fit": "cert",
+      "note": "Chartered Institute of Architectural Technologists."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "notes": [
+    {
+      "tool": "pyRevit",
+      "title": "Writing pyRevit tools for IronPython",
+      "intro": "pyRevit still runs most tools on IronPython, so modern Python habits break them.",
+      "points": [
+        "No f-strings, no dataclasses and no type hints.",
+        "Keep the code CPython compatible so it survives a switch of engine.",
+        "Keep three living documents per suite: a project brief, a development plan and a session handoff."
+      ]
+    },
+    {
+      "tool": "C#",
+      "title": "One add-in for three Revit versions",
+      "intro": "Revit changed .NET runtime between releases, so one build no longer fits all.",
+      "points": [
+        "Revit 2025 and 2026 run on .NET 8.",
+        "Revit 2027 runs on .NET 10.",
+        "Keep one codebase and build a target for each version, as IFC Schema Doctor does."
+      ]
+    },
+    {
+      "tool": "Revit",
+      "title": "Door tags that stay unique",
+      "intro": "The tag rule used on Sakra World Hospital.",
+      "points": [
+        "A tag is material, size number and height letter: WD1A.",
+        "Size numbers count up within each material, starting at 1.",
+        "Identical doors share one tag; different doors never do.",
+        "Civil height 2400 mm for normal doors, 2100 mm for shaft and DB doors."
+      ]
+    },
+    {
+      "tool": "Revit",
+      "title": "Type names that sort themselves",
+      "intro": "One naming pattern for every Revit category.",
+      "points": [
+        "Role, Element, Function, Material, Grade, Thickness.",
+        "Concrete grades come from the structural design basis report, not from memory.",
+        "Structure, architecture and interiors keep their own levels, each in their own model."
+      ]
+    },
+    {
+      "tool": "COBie",
+      "title": "COBie checks before you submit",
+      "intro": "What I check on every COBie workbook.",
+      "points": [
+        "No orphan types: every type has at least one component.",
+        "No sample values left in the data.",
+        "Dates in YYYY-MM-DD and one currency throughout.",
+        "Contact, Facility and Floor sheets identical across the team workbooks.",
+        "The full chain validates: contact, facility, floor, space, type, component."
+      ]
+    },
+    {
+      "tool": "ISO 19650",
+      "title": "Reading an ISO 19650 file name",
+      "intro": "WZB-GR04-XX-00-DR-A-102, field by field.",
+      "points": [
+        "Project, originator, zone, level, type, discipline, number.",
+        "Types: DR drawing, M3 model, RP report, SH schedule, CO COBie, PD product data.",
+        "XX means no zone or level applies; 00 is the ground level."
+      ]
+    },
+    {
+      "tool": "Dynamo",
+      "title": "MEP openings at scale",
+      "intro": "What made the penetration script reliable across a large model.",
+      "points": [
+        "Filter by phase and check worksets before writing anything.",
+        "Cache intersection solids instead of recomputing them.",
+        "Write in batched transactions."
+      ]
+    },
+    {
+      "tool": "Synchro",
+      "title": "From IFC to a 4D programme",
+      "intro": "Lessons from the WeZig sequence in Synchro Pro.",
+      "points": [
+        "Auto-match model elements to tasks from IFC properties.",
+        "Fix logic cycles before setting up any animation.",
+        "Audit the MS Project XML: on WeZig, 208 tasks needed checking."
+      ]
+    }
+  ]
+}

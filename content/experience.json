@@ -1,0 +1,115 @@
+{
+  "roles": [
+    {
+      "status": "current",
+      "title": "BIM Architect and Coordinator",
+      "org": "WAL·L Architecture",
+      "period": "Feb 2025 – Present",
+      "duration": "1 yr 11 mo",
+      "place": "Delhi NCR, India",
+      "focus": "Sakra World Hospital · MHPL Phase 1C",
+      "points": [
+        "Set up and coordinate the federated Revit models for Sakra World Hospital: three architecture volumes plus facade, structure, core and specialist blocks.",
+        "Run door standardisation on Sakra: one master list of sizes and a tag rule that keeps identical doors identical.",
+        "Built the master door schedule system for MHPL Phase 1C, with NBC 2016 and IS 3614 fire ratings and an interactive checking tool.",
+        "Standardise type names across Revit categories with a Role, Element, Function, Material, Grade and Thickness convention.",
+        "Write Dynamo and pyRevit scripts for MEP openings, finish walls, line-to-wall conversion, floor boundaries and upstands.",
+        "Create annotation and model families, including 12 shaft tag types and 81 footing types from a type catalogue."
+      ],
+      "tags": [
+        "Revit 2027",
+        "Dynamo",
+        "pyRevit",
+        "C#",
+        "Navisworks"
+      ]
+    },
+    {
+      "status": "past",
+      "title": "Architect",
+      "org": "FiveD",
+      "period": "Feb 2022 – Feb 2025",
+      "duration": "3 yr 1 mo",
+      "place": "Gurugram, India",
+      "focus": "Data centres · Master plans · Visualisation",
+      "points": [
+        "Took the PHL data centre campus from schematic design to 100% permit drawings, interiors and exteriors included, with client interaction and consultant coordination.",
+        "Delivered BIM across more than 12 hyperscale data centre facilities for HKS and LPA.",
+        "Designed building typologies, interiors and the road layout for the Jabal Al-Lith island master plan on the Red Sea.",
+        "Drew existing layouts and proposed master plans for California school districts with LPA, and built Power BI reports with a voting feature.",
+        "Ran QA/QC for the team on the LPA school district master plans.",
+        "Built textured, UV-mapped 3D models for visualisation teams on resorts in Dubai and on Hoag in Irvine.",
+        "Rebuilt old school buildings in Revit from hand-drawn blueprints for gym renovations in Orange County."
+      ],
+      "tags": [
+        "Revit",
+        "Navisworks",
+        "Rhino 3D",
+        "Enscape",
+        "Power BI",
+        "Bluebeam",
+        "AutoCAD"
+      ]
+    },
+    {
+      "status": "past",
+      "title": "Architect",
+      "org": "Aestom Architects",
+      "period": "Jul – Aug 2021",
+      "duration": "2 mo",
+      "place": "India",
+      "focus": "Commercial building and interiors",
+      "points": [
+        "Commercial building design and planning, with interior, facade and terrace design and stilt parking.",
+        "Client pitches, contract signing and negotiation.",
+        "Electrical and construction drawings, 3D rendering and visualisation.",
+        "Site supervision and work overview."
+      ],
+      "tags": [
+        "AutoCAD",
+        "SketchUp",
+        "Lumion",
+        "Photoshop"
+      ]
+    },
+    {
+      "status": "past",
+      "title": "Researcher",
+      "org": "Amity University",
+      "period": "Jul 2019 – Dec 2021",
+      "duration": "3 projects",
+      "place": "Noida, India",
+      "focus": "Research and dissertation",
+      "points": [
+        "Dissertation on housing for fishing communities in coastal India under Coastal Regulation Zone rules (2021).",
+        "Paper on circulation space and the location of businesses in an unplanned settlement, using space syntax (2020 to 2021).",
+        "Paper on architectural supergraphics in identity design (2019)."
+      ],
+      "tags": [
+        "Space syntax",
+        "Urban design",
+        "Housing"
+      ]
+    },
+    {
+      "status": "past",
+      "title": "Junior Architect",
+      "org": "Shobha Buildtech",
+      "period": "Dec 2018 – May 2019",
+      "duration": "6 mo",
+      "place": "India",
+      "focus": "Offices and residences",
+      "points": [
+        "Office and residence design and planning.",
+        "Interior space planning and facade design.",
+        "Electrical and construction drawings, 3D rendering and visualisation."
+      ],
+      "tags": [
+        "AutoCAD",
+        "SketchUp",
+        "Lumion",
+        "Photoshop"
+      ]
+    }
+  ]
+}

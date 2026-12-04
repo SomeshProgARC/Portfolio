@@ -1,0 +1,165 @@
+{
+  "name": "Somesh Siddharth",
+  "shortName": "Sid",
+  "wordmark": "siddharth.",
+  "role": "BIM Architect and Coordinator",
+  "availability": "Open to BIM Lead roles",
+  "heroLines": [
+    "BIM Architect",
+    "and Coordinator,",
+    "hospitals first"
+  ],
+  "practiceSince": "2018",
+  "city": "Greater Noida",
+  "region": "Delhi NCR, India",
+  "coordinates": "28.47° N, 77.50° E",
+  "timezone": "Asia/Kolkata",
+  "timezoneLabel": "IST",
+  "phone": "+91 76783 02862",
+  "email": "",
+  "linkedin": "https://www.linkedin.com/in/ssiddhartharch",
+  "linkedinHandle": "ssiddhartharch",
+  "github": "https://github.com/SomeshProgARC",
+  "githubHandle": "SomeshProgARC",
+  "ticker": [
+    "BIM coordination",
+    "ISO 19650",
+    "Revit automation",
+    "IFC and BCF",
+    "COBie handover",
+    "4D and 5D",
+    "Healthcare",
+    "Hyperscale data centres",
+    "Permit drawings",
+    "Master planning",
+    "Space syntax",
+    "Door standards"
+  ],
+  "about": {
+    "portrait": "images/portrait.jpg",
+    "credentials": [
+      "B.Arch",
+      "MSc Global BIM",
+      "Outstanding FMP, 2026",
+      "ISO 19650 IM, Level 3",
+      "English, Hindi"
+    ],
+    "statement": "I coordinate hospital models at WAL·L Architecture",
+    "statementMuted": "and write the Revit tools that take the repetition out of them.",
+    "paragraphs": [
+      "Before WAL·L, I spent three years as an architect at FiveD: a data centre campus from schematic design to permit drawings, school district master plans in California and an island master plan on the Red Sea.",
+      "I started in practice in 2018 on offices, homes and commercial buildings, and wrote research papers on space syntax and supergraphics while studying at Amity University.",
+      "I hold a B.Arch and an MSc in Global BIM Management from Zigurat, and trained in data centre design with EPI (CDCP). Next: MCIAT, and a role as BIM Lead or Manager on large, complex buildings."
+    ],
+    "stats": [
+      {
+        "n": "12+",
+        "text": "Hyperscale data centre facilities delivered at FiveD"
+      },
+      {
+        "n": "{projects}",
+        "text": "Projects, studies and tools on this page"
+      },
+      {
+        "n": "{software}",
+        "text": "Pieces of software I have built"
+      },
+      {
+        "n": "4",
+        "text": "Countries of project work: India, the USA, Saudi Arabia and the UAE"
+      }
+    ],
+    "mottoLine1": "Model it once.",
+    "mottoLine2": "Build it right."
+  },
+  "capabilities": [
+    {
+      "title": "Architecture and planning",
+      "text": "From concept to 100% permit drawings, island and school district master plans, and 3D models for visualisation teams.",
+      "tools": [
+        "Revit",
+        "Rhino 3D",
+        "Enscape",
+        "AutoCAD"
+      ]
+    },
+    {
+      "title": "BIM coordination",
+      "text": "Federated models, level and grid control, clash review and issue tracking across disciplines.",
+      "tools": [
+        "Revit",
+        "Navisworks",
+        "BCF",
+        "ACC"
+      ]
+    },
+    {
+      "title": "Standards and information",
+      "text": "ISO 19650 naming, EIR, AIR and delivery plans, door and type standards, and COBie handover data.",
+      "tools": [
+        "ISO 19650",
+        "EIR and AIR",
+        "COBie",
+        "NBC 2016"
+      ]
+    },
+    {
+      "title": "Automation and tools",
+      "text": "Dynamo graphs, pyRevit suites and C# add-ins that take repeated work off the team.",
+      "tools": [
+        "Dynamo",
+        "pyRevit",
+        "C#",
+        "Python"
+      ]
+    },
+    {
+      "title": "Time, cost and carbon",
+      "text": "4D sequencing, 5D cost from IFC, A1 to A3 embodied carbon and Power BI dashboards.",
+      "tools": [
+        "Synchro",
+        "IFC",
+        "ICE",
+        "Power BI"
+      ]
+    }
+  ],
+  "alsoWorksIn": "ArchiCAD, AutoCAD, Rhino 3D, Synchro, Bluebeam, ACC and BIM 360, IDP and PIR, Enscape, Lumion, SketchUp, Blender, InDesign, Illustrator, Photoshop",
+  "process": [
+    {
+      "title": "Set up",
+      "text": "Levels, grids, worksets and naming agreed before anyone models. Structure, architecture and interiors keep their own levels."
+    },
+    {
+      "title": "Model",
+      "text": "Each discipline in its own model, split into volumes when the building is too big for one file."
+    },
+    {
+      "title": "Coordinate",
+      "text": "Federate, run clash checks and track every issue in BCF until it is closed."
+    },
+    {
+      "title": "Hand over",
+      "text": "Schedules, IFC and COBie checked against the standard before they are issued."
+    }
+  ],
+  "contact": {
+    "statement": "Let’s talk about your next model.",
+    "note": "Open to BIM Lead and BIM Manager roles across Delhi NCR."
+  },
+  "footer": {
+    "basedIn": [
+      "Greater Noida",
+      "Delhi NCR, India",
+      "Open to roles across Delhi NCR"
+    ],
+    "workingOn": [
+      "Hospital BIM at WAL·L",
+      "XIP, an IFC and BCF viewer"
+    ],
+    "colophon": [
+      "Set in Geist and Geist Mono",
+      "Designed in Claude Design"
+    ]
+  }
+}

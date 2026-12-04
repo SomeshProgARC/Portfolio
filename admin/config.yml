@@ -1,0 +1,317 @@
+# Admin page for the portfolio. Open https://YOUR-SITE/admin/ and sign in with GitHub.
+# Every save is a commit to the repository; GitHub Pages republishes the site in about a minute.
+backend:
+  name: github
+  repo: SomeshProgARC/Portfolio
+  branch: main
+media_folder: images/uploads
+public_folder: /images/uploads
+site_url: https://someshprogarc.github.io/Portfolio/
+display_url: https://someshprogarc.github.io/Portfolio/
+
+collections:
+  - name: content
+    label: Portfolio
+    editor: { preview: false }
+    files:
+      # ------------------------------------------------------------ PROJECTS
+      - name: projects
+        label: Projects
+        file: content/projects.json
+        fields:
+          - name: projects
+            label: Projects
+            label_singular: Project
+            widget: list
+            summary: "{{fields.title}} · {{fields.sector}}"
+            fields:
+              - { name: title, label: Title, widget: string }
+              - name: cat
+                label: Category
+                widget: select
+                options:
+                  - { label: "Healthcare", value: "health" }
+                  - { label: "Data centres", value: "data" }
+                  - { label: "Architecture", value: "arch" }
+                  - { label: "Education", value: "edu" }
+                  - { label: "Master's", value: "study" }
+                  - { label: "Research", value: "research" }
+                  - { label: "Software", value: "code" }
+              - { name: featured, label: "Featured (show in Selected work)", widget: boolean, default: false, required: false }
+              - { name: sector, label: "Type", widget: string, hint: "e.g. Healthcare, Revit add-in, Data centre" }
+              - { name: place, label: Place, widget: string, required: false }
+              - { name: firm, label: "Firm or client", widget: string, required: false }
+              - { name: summary, label: Summary, widget: text }
+              - { name: image, label: "Image (optional, replaces the drawing)", widget: image, required: false, hint: "A render, photo or screenshot. Landscape works best (5:3)." }
+              - name: kind
+                label: "Drawing style (used when there is no image)"
+                widget: select
+                default: plan
+                required: false
+                options:
+                  - { label: "Floor plan", value: "plan" }
+                  - { label: "Door schedule", value: "door" }
+                  - { label: "Server racks", value: "rack" }
+                  - { label: "Tower massing", value: "tower" }
+                  - { label: "Low-rise massing", value: "low" }
+                  - { label: "Site plan", value: "site" }
+                  - { label: "Chart", value: "chart" }
+                  - { label: "Isometric", value: "iso" }
+                  - { label: "4D programme", value: "gantt" }
+                  - { label: "Data table", value: "table" }
+                  - { label: "App window", value: "app" }
+                  - { label: "Code", value: "code" }
+                  - { label: "Island master plan", value: "island" }
+                  - { label: "Space syntax", value: "syntax" }
+                  - { label: "Render", value: "render" }
+                  - { label: "Courtyard", value: "court" }
+                  - { label: "Supergraphic", value: "graphic" }
+                  - { label: "PDF pages", value: "pdf" }
+                  - { label: "Checklist", value: "check" }
+                  - { label: "Revit ribbon", value: "ribbon" }
+                  - { label: "Node graph", value: "nodes" }
+                  - { label: "MCP bridge", value: "bridge" }
+                  - { label: "Audio wave", value: "wave" }
+              - name: details
+                label: "What I did"
+                widget: list
+                required: false
+                field: { name: point, label: Point, widget: text }
+              - name: facts
+                label: Facts
+                widget: list
+                required: false
+                summary: "{{fields.label}}: {{fields.value}}"
+                fields:
+                  - { name: label, label: "Label (e.g. Stage, Role, Tools)", widget: string }
+                  - { name: value, label: Value, widget: string }
+      # ------------------------------------------------------------ CERTIFICATES
+      - name: certificates
+        label: Certificates and awards
+        file: content/certificates.json
+        fields:
+          - name: award
+            label: Award panel
+            widget: object
+            collapsed: true
+            fields:
+              - { name: show, label: "Show the award panel", widget: boolean, default: true }
+              - { name: label, label: "Small line (who and when)", widget: string }
+              - { name: title, label: Title, widget: string }
+              - { name: text, label: Text, widget: text }
+              - { name: chips, label: Tags, widget: list, required: false, field: { name: chip, label: Tag, widget: string } }
+          - name: extraStat
+            label: "Third number (optional)"
+            widget: object
+            collapsed: true
+            required: false
+            hint: "Leave empty to show the number of issuing organisations."
+            fields:
+              - { name: n, label: Number, widget: string, required: false }
+              - { name: text, label: Text, widget: string, required: false }
+          - name: certificates
+            label: Certificates
+            label_singular: Certificate
+            widget: list
+            summary: "{{fields.title}} · {{fields.date}}"
+            fields:
+              - { name: title, label: Title, widget: string }
+              - { name: issuer, label: "Issuer (e.g. Bentley Systems, ZIGURAT)", widget: string }
+              - name: type
+                label: Type
+                widget: select
+                default: Certification
+                options: [Certification, Course, Membership, Exam attempted]
+              - { name: date, label: "Date shown (e.g. Nov 2026)", widget: string }
+              - { name: key, label: "Sort date (YYYY-MM)", widget: string, required: false, hint: "Leave empty to work it out from the date above." }
+              - { name: idLabel, label: "Label for the ID row", widget: string, default: ID, required: false, hint: "ID, Score, Badge…" }
+              - { name: cid, label: "Credential ID", widget: string, required: false }
+              - { name: skills, label: Skills, widget: string, required: false }
+              - { name: img, label: "Certificate or badge image", widget: image, required: false }
+              - name: fit
+                label: Image shape
+                widget: select
+                default: cert
+                required: false
+                options:
+                  - { label: "Certificate (landscape sheet)", value: cert }
+                  - { label: "Badge (round or square)", value: badge }
+              - { name: note, label: "Note (optional)", widget: text, required: false }
+      # ------------------------------------------------------------ BLOG
+      - name: posts
+        label: Blog
+        file: content/posts.json
+        fields:
+          - name: posts
+            label: Posts
+            label_singular: Post
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { name: title, label: Title, widget: string }
+              - { name: topic, label: "Topic (e.g. Standards, Coordination)", widget: string }
+              - { name: date, label: "Date (optional)", widget: string, required: false }
+              - { name: body, label: Text, widget: text, hint: "Leave an empty line between paragraphs. The first sentence becomes the excerpt." }
+      # ------------------------------------------------------------ NOTES
+      - name: notes
+        label: BIM notes
+        file: content/notes.json
+        fields:
+          - name: notes
+            label: Notes
+            label_singular: Note
+            widget: list
+            summary: "{{fields.title}} · {{fields.tool}}"
+            fields:
+              - { name: tool, label: "Tool or topic (e.g. Revit, COBie)", widget: string }
+              - { name: title, label: Title, widget: string }
+              - { name: intro, label: "Intro line", widget: text }
+              - { name: points, label: Points, widget: list, field: { name: point, label: Point, widget: text } }
+      # ------------------------------------------------------------ KNOWLEDGE
+      - name: knowledge
+        label: Knowledge share
+        file: content/knowledge.json
+        fields:
+          - name: items
+            label: Resources
+            label_singular: Resource
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { name: title, label: Title, widget: string }
+              - { name: text, label: Description, widget: text }
+              - { name: formats, label: "Formats (e.g. PDF, HTML guide)", widget: list, field: { name: format, label: Format, widget: string } }
+      # ------------------------------------------------------------ EXPERIENCE
+      - name: experience
+        label: Experience
+        file: content/experience.json
+        fields:
+          - name: roles
+            label: Roles
+            label_singular: Role
+            widget: list
+            summary: "{{fields.title}} · {{fields.org}}"
+            fields:
+              - name: status
+                label: Status
+                widget: select
+                default: past
+                options:
+                  - { label: "Current", value: current }
+                  - { label: "Completed", value: past }
+              - { name: title, label: "Job title", widget: string }
+              - { name: org, label: Company, widget: string }
+              - { name: period, label: "Period (e.g. Feb 2025 – Present)", widget: string }
+              - { name: duration, label: "Duration (e.g. 1 yr 11 mo)", widget: string, required: false }
+              - { name: place, label: Place, widget: string, required: false }
+              - { name: focus, label: "Main projects", widget: string, required: false }
+              - { name: points, label: "What I did", widget: list, field: { name: point, label: Point, widget: text } }
+              - { name: tags, label: Skills, widget: list, required: false, field: { name: tag, label: Skill, widget: string } }
+      # ------------------------------------------------------------ EDUCATION
+      - name: education
+        label: Education
+        file: content/education.json
+        fields:
+          - name: stats
+            label: Numbers
+            widget: list
+            summary: "{{fields.n}} {{fields.text}}"
+            fields:
+              - { name: n, label: Number, widget: string }
+              - { name: text, label: Text, widget: string }
+          - name: degrees
+            label: Degrees
+            label_singular: Degree
+            widget: list
+            summary: "{{fields.prog}}"
+            fields:
+              - { name: level, label: "Level (e.g. Master, Bachelor)", widget: string }
+              - name: status
+                label: Status
+                widget: select
+                options: [Ongoing, Completed]
+              - { name: prog, label: Programme, widget: string }
+              - { name: school, label: School, widget: string }
+              - { name: aff, label: "Affiliation or city", widget: string, required: false }
+              - { name: period, label: Period, widget: string }
+              - { name: duration, label: Duration, widget: string, required: false }
+              - name: items
+                label: Details
+                widget: list
+                required: false
+                summary: "{{fields.label}}"
+                fields:
+                  - { name: label, label: "Label (e.g. Thesis, Award)", widget: string }
+                  - { name: value, label: Value, widget: text }
+      # ------------------------------------------------------------ PROFILE
+      - name: site
+        label: "Profile, about and contact"
+        file: content/site.json
+        fields:
+          - { name: name, label: "Full name", widget: string }
+          - { name: shortName, label: "Short name (used for the giant footer mark)", widget: string }
+          - { name: wordmark, label: "Big word on the home page", widget: string }
+          - { name: role, label: Role, widget: string }
+          - { name: availability, label: "Availability pill (top of the page)", widget: string }
+          - { name: heroLines, label: "Hero lines (up to 3)", widget: list, field: { name: line, label: Line, widget: string } }
+          - { name: practiceSince, label: "In practice since (year)", widget: string }
+          - { name: city, label: City, widget: string }
+          - { name: region, label: "Region, country", widget: string }
+          - { name: coordinates, label: Coordinates, widget: string, required: false }
+          - { name: timezone, label: "Time zone for the clock", widget: string, default: Asia/Kolkata }
+          - { name: timezoneLabel, label: "Time zone label", widget: string, default: IST }
+          - { name: phone, label: Phone, widget: string }
+          - { name: email, label: "Email (optional; adds an email card)", widget: string, required: false }
+          - { name: linkedin, label: "LinkedIn URL", widget: string }
+          - { name: linkedinHandle, label: "LinkedIn name shown", widget: string }
+          - { name: github, label: "GitHub URL", widget: string }
+          - { name: githubHandle, label: "GitHub name shown", widget: string }
+          - { name: ticker, label: "Scrolling band words", widget: list, field: { name: word, label: Word, widget: string } }
+          - name: about
+            label: About
+            widget: object
+            fields:
+              - { name: portrait, label: Portrait, widget: image }
+              - { name: credentials, label: "Credentials under the portrait", widget: list, field: { name: item, label: Item, widget: string } }
+              - { name: statement, label: "Statement (dark part)", widget: text }
+              - { name: statementMuted, label: "Statement (blue part)", widget: text }
+              - { name: paragraphs, label: Paragraphs, widget: list, field: { name: paragraph, label: Paragraph, widget: text } }
+              - name: stats
+                label: Numbers
+                widget: list
+                hint: "Type {projects} or {software} as the number to count them automatically."
+                summary: "{{fields.n}} {{fields.text}}"
+                fields:
+                  - { name: n, label: Number, widget: string }
+                  - { name: text, label: Text, widget: string }
+              - { name: mottoLine1, label: "Motto, line 1", widget: string }
+              - { name: mottoLine2, label: "Motto, line 2", widget: string }
+          - name: capabilities
+            label: Capabilities
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { name: title, label: Title, widget: string }
+              - { name: text, label: Text, widget: text }
+              - { name: tools, label: Tools, widget: list, field: { name: tool, label: Tool, widget: string } }
+          - { name: alsoWorksIn, label: "Also works in", widget: text }
+          - name: process
+            label: Process steps
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { name: title, label: Title, widget: string }
+              - { name: text, label: Text, widget: text }
+          - name: contact
+            label: Contact
+            widget: object
+            fields:
+              - { name: statement, label: Statement, widget: string }
+              - { name: note, label: "Note under the phone number", widget: string }
+          - name: footer
+            label: Footer
+            widget: object
+            fields:
+              - { name: basedIn, label: "Based in (lines)", widget: list, field: { name: line, label: Line, widget: string } }
+              - { name: workingOn, label: "Working on (lines)", widget: list, field: { name: line, label: Line, widget: string } }
+              - { name: colophon, label: "Colophon (lines)", widget: list, field: { name: line, label: Line, widget: string } }

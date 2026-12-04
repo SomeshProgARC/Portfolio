@@ -1,0 +1,22 @@
+{
+  "posts": [
+    {
+      "title": "One tag per door",
+      "topic": "Standards",
+      "date": "",
+      "body": "On Sakra World Hospital, the door schedule had grown the way schedules do: empty tags, duplicate tags, and the same door size carrying two different names. At design development stage, we fixed the tags first and left the hardware for later.\n\nThe rule is simple. A tag is the material, a size number and a height letter, so WD1A is a wooden door, the first wooden size, at the standard height. Size numbers count up within each material, starting at 1. Identical doors always share a tag, and two different doors never do.\n\nThe sizes come from one master list. Normal doors have a civil height of 2400 mm, shaft and DB doors 2100 mm. Single-leaf doors start at 1100 mm civil width, with shaft and DB doors as the exception. Glass, sliding and lead-lined doors each have their own short list.\n\nWe worked level by level from Level 00, ignoring doors that were already right and fixing only the empty, duplicate and wrong tags."
+    },
+    {
+      "title": "Splitting a hospital into models people can open",
+      "topic": "Coordination",
+      "date": "",
+      "body": "Sakra World Hospital is too big and too varied for one Revit file, so the architecture is split into three volumes: A1 holds basements 1 to 3, A2 levels 0 to 5, and A3 levels 6 to 11 with the mumty.\n\nAround them sit models with a single job: F001 for the facade and shell, S001 for structure, and C001 for the cores, meaning staircases, lifts, their structure and the finishes to lift lobbies and stairs. Specialist blocks get their own files too: LINAC-001, NM-001 for nuclear medicine, and R-001 for the vehicle ramp and its retaining wall.\n\nLevels follow the same logic. Structure, architecture finished floor levels and interiors each keep their own levels in their own model, so nobody edits a level they do not own."
+    },
+    {
+      "title": "One CDE, six people: our master’s project",
+      "topic": "Information management",
+      "date": "",
+      "body": "For our final master’s project at ZIGURAT, six of us took the WeZig Building from BIM execution plan to handover across four delivery stages: B1, B2 for design, B3 for construction and B4 for operation, then a final submission. The faculty later named it an Outstanding Final Master’s Project.\n\nEverything lived in one common data environment set up the ISO 19650 way: work in progress, shared, published and archive, with administration, resources, clash detection, cost and IFC folders beside them.\n\nEvery file follows one naming code: project, originator, zone, level, type, discipline and number. WZB-GR04-XX-00-DR-A-102 is an architectural drawing on level 00; M3 marks a model, RP a report, SH a schedule and CO a COBie file.\n\nMy parts covered BIM management, 4D and 5D, visualisation and facilities management. I built the group’s carbon and cost tools and prepared COBie for HVAC plant and lighting."
+    }
+  ]
+}
