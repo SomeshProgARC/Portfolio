@@ -142,7 +142,7 @@
       var app = document.getElementById('app');
       app.textContent = '';
       app.removeAttribute('aria-busy');
-      DC.mount(app, root, {});
+      if (typeof root === 'function') root(app, window.SITE); else DC.mount(app, root, {});
       document.documentElement.classList.add('ready');
       var h = location.hash.slice(1);
       if (h && h.indexOf('/') < 0 && root === 'Studio') requestAnimationFrame(function () { var t = document.getElementById(h); if (t) t.scrollIntoView(); });

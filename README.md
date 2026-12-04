@@ -4,11 +4,11 @@ BIM Architect and Coordinator, Greater Noida. This repository is the whole websi
 
 | Page | What it is |
 |---|---|
-| `index.html` | One-page portfolio: about, selected work, all projects, experience, education, certificates, contact |
-| `tabs.html` | Tabbed portfolio with the blog, BIM notes and knowledge share (`tabs.html#writing`, `#notes`, `#projects`…) |
+| `index.html` | Home page: intro (the building draws itself, LOD 100 to 500), the pinned "From model to building" story, selected work, every project by employer, numbers, latest writing and certificates, quick answers for recruiters, contact |
+| `tabs.html` | Full portfolio in tabs: about, experience, education, projects, BIM notes, knowledge share, certificates, blog (`tabs.html#writing`, `#notes`, `#about`…) |
 | `admin/` | The admin page: forms to add and edit everything |
 
-Both layouts read the same files in `content/`, so anything you add shows up in both.
+Both pages read the same files in `content/`, so anything you add shows up in both. On the home page, the headline, intro sentence, rotating stamp, the "Now" bar and the recruiter answers are in the admin page under **Profile, about and contact**. Projects you mark as featured appear under Selected work; a project with an image shows the image (grey, turning to colour on hover) instead of the drawing. Certificates and posts dated in the last 30 days get a New tag by themselves.
 
 ## Add or change content
 
@@ -90,13 +90,15 @@ then open `http://localhost:8000`.
 - **Dark mode:** follows the device setting; the moon/sun button switches it and remembers the choice.
 - **Project panel:** arrow keys or swipe for previous and next, Escape to close.
 - **Blog:** read time, date, previous and next post, Share on LinkedIn and Copy link.
-- **Both layouts** share one header with a One page / Tabs switch.
+- **Intro:** plays once per visit; a click or Escape skips it. It never plays for a link to a project, or for anyone who has reduced motion turned on.
+- **Home page:** hover a project in the index to see its drawing float beside the pointer; switch the index between Text and Grid.
 
 ## How it is built
 
 - `assets/dc-lite.js`: a small renderer for the design's components (no framework, no build step).
 - `assets/components.js`: the sections exported from the Claude Design canvas. Design changes are made there and exported again; content changes never need this file.
 - `assets/site-data.js`: loads `content/*.json`, fills in numbering, counts and years, and starts the page.
+- `assets/fresh.js`, `assets/fresh.css` and `assets/drawings.js`: the home page, its motion and the drawings (project diagrams and the hospital block, generated from the Claude Design canvas).
 - `assets/site.css`: base styles and all motion (scroll reveals, hover, load sequence). Motion is off for anyone who has reduced motion turned on.
 - `assets/extras.js` and `assets/ui.css`: header, search, dark mode, phone layout, loading screen.
 - `assets/fonts/`: Geist and Geist Mono, served from the site itself (SIL Open Font License).

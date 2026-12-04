@@ -261,6 +261,18 @@ collections:
           - { name: wordmark, label: "Big word on the home page", widget: string }
           - { name: role, label: Role, widget: string }
           - { name: availability, label: "Availability pill (top of the page)", widget: string }
+          - { name: headline, label: "Home page headline (two lines: left and right of the building)", widget: list, max: 2, field: { name: line, label: Line, widget: string } }
+          - { name: lede, label: "Home page intro sentence", widget: text }
+          - { name: stamp, label: "Rotating stamp text", widget: string, hint: "Short phrases joined with a dot, about 50 characters." }
+          - { name: now, label: "Now working on (black bar under the hero)", widget: string, required: false }
+          - name: faq
+            label: "Quick answers for recruiters"
+            label_singular: Answer
+            widget: list
+            summary: "{{fields.q}}"
+            fields:
+              - { name: q, label: Question, widget: string }
+              - { name: a, label: Answer, widget: text }
           - { name: heroLines, label: "Hero lines (up to 3)", widget: list, field: { name: line, label: Line, widget: string } }
           - { name: practiceSince, label: "In practice since (year)", widget: string }
           - { name: city, label: City, widget: string }
