@@ -12,9 +12,6 @@
   var html = document.documentElement;
   var TABS = { about: 1, capabilities: 1, toolkit: 1, experience: 1, education: 1, certificates: 1, notes: 1, knowledge: 1, writing: 1, blog: 1, post: 1 };
 
-  function mark(size, a, b) {
-    return '<svg width="' + size + '" height="' + size + '" viewBox="0 0 60 60" aria-hidden="true"><path d="M26 8H6V30H26V52H6" fill="none" stroke="' + a + '" stroke-width="7" stroke-linecap="square"/><path d="M54 8H34V30H54V52H34" fill="none" stroke="' + b + '" stroke-width="7" stroke-linecap="square"/></svg>';
-  }
   var stampN = 0;
   function stamp(text) {
     var id = 'ring' + (++stampN), t = esc(String(text || '').toUpperCase().replace(/\s*·\s*$/, '') + ' · ');
@@ -43,7 +40,7 @@
     var steps = (S.process || []).slice(0, 4), states = ['grid', 'wire', 'coord', 'solid'], lods = ['100', '300', '350', '500'];
     var slots = [['56%', '0', '0'], ['38%', 'auto', '-60px'], ['44%', '12%', '40px'], ['50%', 'auto', '-60px'], ['60%', '20%', '40px']];
     var h = '';
-    h += '<header class="nav" id="nav"><a class="logo" href="#top">' + mark(26, '#ffffff', '#b8c8ff') + '<b>' + esc(site.name) + '</b></a>' +
+    h += '<header class="nav" id="nav"><a class="logo" href="#top"><b class="ln">' + esc(site.name) + '</b><b class="ls" aria-hidden="true">' + esc(site.shortName || site.name) + '</b></a>' +
       '<nav aria-label="Main"><a class="u" href="#work">Work</a><a class="u" href="#index">Index</a><a class="u" href="#process">Process</a><a class="u" href="tabs.html#about">About</a><a class="u" href="tabs.html#writing">Writing</a><a class="u" href="#contact">Contact</a></nav>' +
       '<button class="brk srb" id="srBtn" type="button">[ Search<span class="k">&nbsp;⌘K</span> ]</button><button class="brk menub" id="menuBtn" type="button" aria-expanded="false">[ Menu ]</button><a class="hire" href="#contact">Hire me</a></header>';
     h += '<main><section class="hero" id="top" data-dark><h1 class="sr">' + esc(site.name) + ', ' + esc(site.role) + '</h1><div class="glow" aria-hidden="true"></div>' +
@@ -97,9 +94,9 @@
     h += '<section class="end" id="contact" data-dark><div class="eglow" aria-hidden="true"></div><div class="wrap"><div class="sw">' + stamp(site.stamp || site.availability) + '</div><span class="chipl dk">Contact</span>' +
       '<p class="say">Something</p><p class="say b">worth modelling?</p><a class="tel" href="tel:' + esc(S.phoneTel) + '">' + esc(site.phone) + '</a>' +
       (S.hasEmail ? '<a class="mail u" href="mailto:' + esc(site.email) + '">' + esc(site.email) + '</a>' : '') +
-      '<div class="foot"><span>' + mark(24, '#ffffff', '#3b6bff') + '© ' + S.year + ' ' + esc(site.name) + '</span><span class="links"><a class="u" href="' + esc(site.linkedin) + '">LinkedIn</a><a class="u" href="' + esc(site.github) + '">GitHub</a>' +
+      '<div class="foot"><span>© ' + S.year + ' ' + esc(site.name) + '</span><span class="links"><a class="u" href="' + esc(site.linkedin) + '">LinkedIn</a><a class="u" href="' + esc(site.github) + '">GitHub</a>' +
       '<a class="u" href="tabs.html#writing">Blog</a><a class="u" href="tabs.html#notes">BIM notes</a><a class="u" href="tabs.html">Full portfolio</a></span><button class="brk" id="toTop" type="button">[ Back to top ]</button></div></div></section></main>';
-    h += '<button class="corner" id="corner" type="button" aria-label="Back to top">' + mark(30, '#0b0b0b', '#1740c9') + '</button>';
+    h += '<button class="corner" id="corner" type="button" aria-label="Back to top"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 16V4M4.5 9.5 10 4l5.5 5.5" fill="none" stroke="#0b0b0b" stroke-width="1.8"/></svg></button>';
     h += '<div id="pv" role="dialog" aria-modal="true" aria-labelledby="pvT" hidden><div class="pv-top"><span class="mono" id="pvN"></span><span class="mono" id="pvF"></span><span class="sp"></span>' +
       '<button class="brk" id="pvPrev" type="button">[ Prev ]</button><button class="brk" id="pvNext" type="button">[ Next ]</button><button class="brk" id="pvClose" type="button">[ Close · Esc ]</button></div>' +
       '<div class="pv-body"><div><div class="pv-art t-dark dw" id="pvArt"></div><div class="pv-gal" id="pvGal"></div></div><div class="pv-info" id="pvInfo"><span class="mono" id="pvS" style="color:#a3a3a0"></span><h2 id="pvT"></h2><p id="pvSum"></p><dl id="pvFacts"></dl><ul id="pvDet"></ul></div></div>' +
