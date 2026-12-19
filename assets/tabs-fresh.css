@@ -34,3 +34,9 @@ html[data-theme="dark"] #top{--ink:#ecece9!important;--paper:#121211!important;-
 /* no logo mark: the name, the short name on phones */
 nav[aria-label="Pages"]>div>a:first-child .ls{display:none}
 @media (max-width:520px){nav[aria-label="Pages"]>div>a:first-child{font-size:15px!important}nav[aria-label="Pages"]>div>a:first-child .ln{display:none}nav[aria-label="Pages"]>div>a:first-child .ls{display:inline}}
+
+/* Let narrow screens fit the tab titles and single-column cards inside the gutters. */
+@media (max-width:380px){
+  .tabin h1{font-size:min(64px,calc((100vw - 64px) / 4.9))!important}
+  #index .fade, #certificates div:has(>article.card){grid-template-columns:minmax(0,1fr)!important}
+}

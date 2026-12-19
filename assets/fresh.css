@@ -73,7 +73,9 @@ a{color:inherit}button{font:inherit;color:inherit;background:none;border:0;paddi
 .hire:hover{transform:translateY(-2px)}.nav.light .hire{background:var(--blue);color:#fff}
 .menub{display:none}
 @media (max-width:900px){.nav nav{display:none;position:absolute;left:0;right:0;top:calc(100% + 8px);flex-direction:column;gap:0;padding:8px 16px;border-radius:14px;background:var(--black);color:#fff}
- .nav.open nav{display:flex}.nav nav a{padding:12px 0;font-size:18px}.menub{display:inline-flex}.srb .k{display:none}}
+ /* Leave space for the fixed header, its gap and the phone's bottom inset. */
+ .nav.open nav{display:flex;max-height:calc(100vh - 96px);max-height:calc(100dvh - 96px - env(safe-area-inset-bottom,0px));overflow-y:auto;overscroll-behavior:contain}
+ .nav nav a{flex:none;padding:12px 0;font-size:18px}.menub{display:inline-flex}.srb .k{display:none}}
 @media (max-width:560px){.logo .ln{display:none}.logo .ls{display:inline}}
 
 /* hero */

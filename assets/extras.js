@@ -87,7 +87,7 @@
     tpl: '<sc-if value="{{ open }}"><div class="search" role="dialog" aria-modal="true" aria-label="Search the site">' +
       '<button type="button" class="search-scrim" tabindex="-1" aria-label="Close search" onClick="{{ close }}"></button>' +
       '<div class="search-box">' +
-      '<div class="search-row">' + ICON_SEARCH + '<input type="search" class="search-input" placeholder="Search projects, posts, notes, certificates…" aria-label="Search" autocomplete="off" spellcheck="false" oninput="{{ onInput }}" onkeydown="{{ onKey }}"><button type="button" class="search-esc" onClick="{{ close }}">Esc</button></div>' +
+      '<div class="search-row">' + ICON_SEARCH + '<input type="search" class="search-input" placeholder="{{ prompt }}" aria-label="Search" autocomplete="off" spellcheck="false" oninput="{{ onInput }}" onkeydown="{{ onKey }}"><button type="button" class="search-esc" onClick="{{ close }}">Esc</button></div>' +
       '<p class="search-hint">{{ hint }}</p>' +
       '<ul class="search-list" role="listbox" aria-label="Results"><sc-for list="{{ results }}" as="r"><li role="option" aria-selected="{{ r.sel }}"><button type="button" class="search-item" onClick="{{ r.go }}" onmouseenter="{{ r.hover }}"><span class="si-type">{{ r.type }}</span><span class="si-main"><span class="si-title">{{ r.title }}</span><span class="si-sub">{{ r.sub }}</span></span></button></li></sc-for></ul>' +
       '<sc-if value="{{ empty }}"><p class="search-empty">Nothing matches “{{ q }}”.</p></sc-if>' +
@@ -96,6 +96,9 @@
       return class Search extends DCLogic {
         constructor(p) { super(p); this.state = { open: false, q: '', sel: 0 }; }
         componentDidMount() {
+          this.shortSearch = matchMedia('(max-width: 600px)');
+          this.onWidth = () => { if (this.state.open) this.setState({}); };
+          this.shortSearch.addEventListener('change', this.onWidth);
           this.onOpen = () => this.show();
           this.onKey = (e) => {
             var typing = /input|textarea|select/i.test((e.target && e.target.tagName) || '') || (e.target && e.target.isContentEditable);
@@ -105,7 +108,7 @@
           window.addEventListener('site:search', this.onOpen);
           document.addEventListener('keydown', this.onKey);
         }
-        componentWillUnmount() { window.removeEventListener('site:search', this.onOpen); document.removeEventListener('keydown', this.onKey); }
+        componentWillUnmount() { this.shortSearch.removeEventListener('change', this.onWidth); window.removeEventListener('site:search', this.onOpen); document.removeEventListener('keydown', this.onKey); }
         show() {
           if (this.state.open) return;
           this.back = document.activeElement;
@@ -156,6 +159,7 @@
           var s = this.state, self = this, res = s.open ? this.list() : [], sel = Math.min(s.sel, Math.max(0, res.length - 1));
           this._res = res;
           return {
+            prompt: this.shortSearch && this.shortSearch.matches ? 'Search portfolio' : 'Search projects, posts, notes, certificates…',
             open: s.open, q: s.q, empty: s.open && s.q.trim() && !res.length,
             hint: s.q.trim() ? res.length + ' result' + (res.length === 1 ? '' : 's') + ' · ↑ ↓ to move, Enter to open' : 'Jump to a section, or type to search everything',
             results: res.map(function (r, i) { return { key: r.key, type: r.type, title: r.title, sub: r.sub, sel: i === sel ? 'true' : 'false', go: r.go, hover: function () { if (self.state.sel !== i) self.setState({ sel: i }); } }; }),

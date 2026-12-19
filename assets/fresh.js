@@ -40,9 +40,9 @@
     var steps = (S.process || []).slice(0, 4), states = ['grid', 'wire', 'coord', 'solid'], lods = ['100', '300', '350', '500'];
     var slots = [['56%', '0', '0'], ['38%', 'auto', '-60px'], ['44%', '12%', '40px'], ['50%', 'auto', '-60px'], ['60%', '20%', '40px']];
     var h = '';
-    h += '<header class="nav" id="nav"><a class="logo" href="#top"><b class="ln">' + esc(site.name) + '</b><b class="ls" aria-hidden="true">' + esc(site.shortName || site.name) + '</b></a>' +
-      '<nav aria-label="Main"><a class="u" href="#work">Work</a><a class="u" href="#index">Index</a><a class="u" href="#process">Process</a><a class="u" href="tabs.html#about">About</a><a class="u" href="tabs.html#writing">Writing</a><a class="u" href="#contact">Contact</a></nav>' +
-      '<button class="brk srb" id="srBtn" type="button">[ Search<span class="k">&nbsp;⌘K</span> ]</button><button class="brk menub" id="menuBtn" type="button" aria-expanded="false">[ Menu ]</button><a class="hire" href="#contact">Hire me</a></header>';
+    h += '<header class="nav" id="nav"><a class="logo" href="#top" aria-label="' + esc(site.name) + '"><b class="ln">' + esc(site.name) + '</b><b class="ls" aria-hidden="true">' + esc(site.shortName || site.name) + '</b></a>' +
+      '<nav id="mainMenu" aria-label="Main"><a class="u" href="#work">Work</a><a class="u" href="#index">Index</a><a class="u" href="#process">Process</a><a class="u" href="tabs.html#about">About</a><a class="u" href="tabs.html#writing">Writing</a><a class="u" href="#contact">Contact</a></nav>' +
+      '<button class="brk srb" id="srBtn" type="button">[ Search<span class="k">&nbsp;⌘K</span> ]</button><button class="brk menub" id="menuBtn" type="button" aria-controls="mainMenu" aria-expanded="false">[ Menu ]</button><a class="hire" href="#contact">Hire me</a></header>';
     h += '<main><section class="hero" id="top" data-dark><h1 class="sr">' + esc(site.name) + ', ' + esc(site.role) + '</h1><div class="glow" aria-hidden="true"></div>' +
       '<div class="h-l"><span class="pill enter" style="--d:.1s"><span class="live"></span>' + esc(site.availability) + '</span><p class="disp enter" style="--d:.2s">' + twoLines(head[0]) + '</p>' +
       (site.lede ? '<p class="lede enter" style="--d:.35s">' + esc(site.lede) + '</p>' : '') + '</div>' +
@@ -150,13 +150,20 @@
     }
     addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
     addEventListener('resize', onScroll);
+    var menuBtn = $('#menuBtn'), mobileMenu = matchMedia('(max-width: 900px)');
+    function setMenu(open) {
+      nav.classList.toggle('open', open);
+      menuBtn.setAttribute('aria-expanded', String(open));
+      if (open) $('#mainMenu').scrollTop = 0;
+    }
+    menuBtn.onclick = function () { setMenu(!nav.classList.contains('open')); };
+    mobileMenu.addEventListener('change', function () { setMenu(false); });
     function jump(sel) { var el = $(sel); if (el) el.scrollIntoView({ behavior: RM ? 'auto' : 'smooth' }); }
     $$('a[href^="#"]', app).forEach(function (a) {
       var href = a.getAttribute('href'); if (href.indexOf('#project/') === 0) return;
-      a.addEventListener('click', function (ev) { ev.preventDefault(); nav.classList.remove('open'); jump(href); });
+      a.addEventListener('click', function (ev) { ev.preventDefault(); setMenu(false); jump(href); });
     });
     corner.onclick = $('#toTop').onclick = function () { scrollTo({ top: 0, behavior: RM ? 'auto' : 'smooth' }); };
-    $('#menuBtn').onclick = function () { var o = nav.classList.toggle('open'); this.setAttribute('aria-expanded', o); };
 
     /* index: text or grid, and the floating drawing */
     $$('[data-view]', app).forEach(function (b) {
@@ -231,7 +238,10 @@
       var q = srIn.value.trim().toLowerCase(); items = (q ? IDX.filter(function (x) { return x.s.indexOf(q) >= 0; }) : IDX.slice(0, 6)).slice(0, 12); sel = 0;
       srList.innerHTML = items.length ? items.map(function (x, i) { return '<button type="button" class="sri' + (i ? '' : ' on') + '" role="option" data-j="' + i + '"><span class="mono">' + esc(x.k) + '</span><b>' + esc(x.t) + '</b><span class="mono m">' + esc(x.m) + '</span></button>'; }).join('') : '<p class="mono none">Nothing found. Try hospital, Revit or IFC.</p>';
     }
-    function openSR() { nav.classList.remove('open'); sr.hidden = false; srIn.value = ''; list(); srIn.focus(); }
+    var shortSearch = matchMedia('(max-width: 560px)'), fullPrompt = srIn.placeholder;
+    function updatePrompt() { srIn.placeholder = shortSearch.matches ? 'Search portfolio' : fullPrompt; }
+    shortSearch.addEventListener('change', updatePrompt);
+    function openSR() { setMenu(false); updatePrompt(); sr.hidden = false; srIn.value = ''; list(); srIn.focus(); }
     function closeSR() { sr.hidden = true; }
     function pick(j) { var x = items[j]; if (x) { closeSR(); x.go(); } }
     srIn.addEventListener('input', list);
@@ -257,6 +267,7 @@
         else if (e.key === 'Tab') { var f = $$('button', pv), a = f[0], z = f[f.length - 1]; if (e.shiftKey && document.activeElement === a) { e.preventDefault(); z.focus(); } else if (!e.shiftKey && document.activeElement === z) { e.preventDefault(); a.focus(); } }
         return;
       }
+      if (e.key === 'Escape' && nav.classList.contains('open')) { setMenu(false); menuBtn.focus(); return; }
       if (e.key === '/' && !/input|textarea/i.test(e.target.tagName)) { e.preventDefault(); openSR(); }
     });
 
