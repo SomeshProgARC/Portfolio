@@ -3,19 +3,19 @@
   "name": "Somesh Siddharth",
   "shortName": "Sid",
   "wordmark": "siddharth.",
-  "role": "BIM Architect and Coordinator",
-  "availability": "Open to BIM Lead roles",
+  "role": "BIM Coordinator & BIM Manager",
+  "availability": "Open to BIM Coordinator or Manager roles",
   "headline": [
     "Model it once.",
     "Build it right."
   ],
-  "lede": "BIM Architect and Coordinator, hospitals first. Federated models, ISO 19650 and the Revit tools that take the repetition out.",
-  "stamp": "Open to BIM Lead roles · Delhi NCR · Hospitals first",
+  "lede": "I lead BIM implementation at WAL+L, coordinate hospital design across disciplines and build Revit tools for the team.",
+  "stamp": "BIM Coordinator · BIM Manager · Delhi NCR",
   "now": "Sakra World Hospital · Design development · Door standards",
   "faq": [
     {
       "q": "What roles are you open to?",
-      "a": "BIM Lead and BIM Manager roles on large and complex buildings. Hospitals first."
+      "a": "I’m looking for BIM Coordinator and BIM Manager roles in healthcare and data centres."
     },
     {
       "q": "When can you start?",
@@ -23,7 +23,7 @@
     },
     {
       "q": "Which software do you lead in?",
-      "a": "Revit, Navisworks and ACC for coordination; Dynamo, pyRevit and C# for automation; Synchro for 4D. I also work in ArchiCAD, Bluebeam and Rhino 3D."
+      "a": "I use Revit, Navisworks and ACC for coordination, Dynamo, pyRevit and C# for automation, and Synchro for 4D planning."
     },
     {
       "q": "Do you work to ISO 19650?",
@@ -35,8 +35,8 @@
     }
   ],
   "heroLines": [
-    "BIM Architect",
-    "and Coordinator,",
+    "BIM Coordinator",
+    "& BIM Manager,",
     "hospitals first"
   ],
   "practiceSince": "2018",
@@ -69,22 +69,22 @@
     "portrait": "images/portrait.jpg",
     "credentials": [
       "B.Arch",
-      "MSc Global BIM",
+      "Global BIM Management",
       "Outstanding FMP, 2026",
       "ISO 19650 IM, Level 3",
       "English, Hindi"
     ],
-    "statement": "I coordinate hospital models at WAL·L Architecture",
-    "statementMuted": "and write the Revit tools that take the repetition out of them.",
+    "statement": "I led the move from CAD to BIM at WAL+L.",
+    "statementMuted": "I now coordinate hospital models and develop Revit tools for the team.",
     "paragraphs": [
-      "Before WAL·L, I spent three years as an architect at FiveD: a data centre campus from schematic design to permit drawings, school district master plans in California and an island master plan on the Red Sea.",
-      "I started in practice in 2018 on offices, homes and commercial buildings, and wrote research papers on space syntax and supergraphics while studying at Amity University.",
-      "I hold a B.Arch and an MSc in Global BIM Management from Zigurat, and trained in data centre design with EPI (CDCP). Next: MCIAT, and a role as BIM Lead or Manager on large, complex buildings."
+      "I set up our Revit templates, worksharing standards and review process. On Sakra World Hospital, I bring architecture, structure and services together for review and track which decisions still need an engineer’s response.",
+      "As a Junior BIM Architect at fivD, I worked on US data centres, California school master plans and a Red Sea island development. I also taught nine sessions across Navisworks, Revit and Power BI, wrote eight tutorials and designed a practical Revit assessment.",
+      "I completed my master’s in Global BIM Management at ZIGURAT in December 2026. Our six-person team received the Outstanding Final Master’s Project award for WeZig Building. I also trained in data centre design with EPI."
     ],
     "stats": [
       {
         "n": "12+",
-        "text": "Hyperscale data centre facilities delivered at FiveD"
+        "text": "Hyperscale data centre facilities I worked on at fivD"
       },
       {
         "n": "{projects}",
@@ -96,7 +96,7 @@
       },
       {
         "n": "4",
-        "text": "Countries of project work: India, the USA, Saudi Arabia and the UAE"
+        "text": "Countries of project work across India, the USA, Saudi Arabia and the UAE"
       }
     ],
     "mottoLine1": "Model it once.",
@@ -115,7 +115,7 @@
     },
     {
       "title": "BIM coordination",
-      "text": "Federated models, level and grid control, clash review and issue tracking across disciplines.",
+      "text": "I train teams to set up federated models, check levels and grids, review clashes and track issues across disciplines.",
       "tools": [
         "Revit",
         "Navisworks",
@@ -166,7 +166,7 @@
     },
     {
       "title": "Coordinate",
-      "text": "Federate, run clash checks and track every issue in BCF until it is closed."
+      "text": "Review clashes across disciplines, assign each question and track open items separately from confirmed decisions."
     },
     {
       "title": "Hand over",
@@ -175,7 +175,7 @@
   ],
   "contact": {
     "statement": "Let’s talk about your next model.",
-    "note": "Open to BIM Lead and BIM Manager roles across Delhi NCR."
+    "note": "Open to BIM Coordinator & BIM Manager roles in healthcare and data centres."
   },
   "footer": {
     "basedIn": [
@@ -184,8 +184,8 @@
       "Open to roles across Delhi NCR"
     ],
     "workingOn": [
-      "Hospital BIM at WAL·L",
-      "XIP, an IFC and BCF viewer"
+      "Hospital BIM at WAL+L",
+      "RevitXcelerate and XIP"
     ],
     "colophon": [
       "Set in Geist and Geist Mono",

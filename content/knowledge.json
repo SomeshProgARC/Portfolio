@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "title": "fivD Academy and team training",
+      "formats": [
+        "8 tutorials",
+        "Revit assessment"
+      ],
+      "text": "I taught Navisworks at fivD Academy, Revit for the Chandigarh team and Power BI for model reporting. My two-hour Revit test covered modelling, sheets and annotation."
+    },
+    {
       "title": "Navisworks power-user masterclass",
       "formats": [
         "HTML guide"

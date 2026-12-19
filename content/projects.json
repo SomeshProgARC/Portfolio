@@ -6,16 +6,15 @@
       "featured": true,
       "sector": "Healthcare",
       "place": "Bengaluru, India",
-      "firm": "WAL·L",
-      "summary": "A federated Revit setup for a multi-block hospital, with every door on one master list and one naming convention across the models.",
+      "firm": "WAL+L",
+      "summary": "I set up BIM for a 400-bed hospital, coordinated discipline models and tracked design questions before drawing reviews.",
       "image": "",
       "kind": "plan",
       "details": [
-        "Architecture split into three volumes: basements 1 to 3, levels 0 to 5, and levels 6 to 11 with the mumty.",
-        "Separate facade, structure, core, LINAC, nuclear medicine and vehicle ramp models.",
-        "Door tags built from material, size number and height letter, so identical doors always share one tag.",
-        "Type names follow Role, Element, Function, Material, Grade and Thickness, with concrete grades from the structural design basis.",
-        "81 isolated footing types generated from a type catalogue."
+        "I led the move from CAD to Revit, trained architects and set up templates and local worksharing.",
+        "I divided the architectural model into three volumes and coordinated the interfaces with structure, services and specialist areas.",
+        "I tracked open questions separately from engineer confirmations. A requested link setting still needs a check in the loaded model.",
+        "I standardised door sizes and tags across the architectural models."
       ],
       "facts": [
         {
@@ -24,11 +23,15 @@
         },
         {
           "label": "Role",
-          "value": "BIM Architect and Coordinator"
+          "value": "BIM Architect"
+        },
+        {
+          "label": "Scope",
+          "value": "BIM implementation and coordination"
         },
         {
           "label": "Tools",
-          "value": "Revit 2027, Dynamo, pyRevit"
+          "value": "Revit, Navisworks, Dynamo, pyRevit"
         }
       ]
     },
@@ -38,7 +41,7 @@
       "featured": true,
       "sector": "Healthcare",
       "place": "India",
-      "firm": "WAL·L",
+      "firm": "WAL+L",
       "summary": "A master door schedule system for a hospital phase, from fire ratings to an interactive tool the team uses to check openings.",
       "image": "",
       "kind": "door",
@@ -52,7 +55,7 @@
       "facts": [
         {
           "label": "Role",
-          "value": "BIM Architect and Coordinator"
+          "value": "BIM Architect"
         },
         {
           "label": "Standards",
@@ -70,7 +73,7 @@
       "featured": false,
       "sector": "Resorts and hospitals",
       "place": "Dubai and Irvine, USA",
-      "firm": "FiveD",
+      "firm": "fivD",
       "summary": "Detailed 3D models for on-site visualisation teams, on resort and hospital projects including LPA work for Hoag.",
       "image": "",
       "kind": "render",
@@ -95,8 +98,8 @@
       "featured": true,
       "sector": "Hyperscale data centre",
       "place": "Philadelphia, USA",
-      "firm": "FiveD",
-      "summary": "A data centre campus taken from schematic design through design development to 100% permit construction drawings, interiors and exteriors included.",
+      "firm": "fivD",
+      "summary": "I coordinated interior and exterior models with consultants, from schematic design through the permit drawing set.",
       "image": "",
       "kind": "rack",
       "details": [
@@ -112,7 +115,7 @@
         },
         {
           "label": "Role",
-          "value": "Architect"
+          "value": "Junior BIM Architect"
         },
         {
           "label": "Tools",
@@ -126,7 +129,7 @@
       "featured": false,
       "sector": "Hyperscale data centres",
       "place": "USA",
-      "firm": "FiveD",
+      "firm": "fivD",
       "summary": "BIM delivery across more than 12 hyperscale facilities in all, including the BWI campus, for HKS and LPA.",
       "image": "",
       "kind": "rack",
@@ -155,7 +158,7 @@
       "featured": false,
       "sector": "Island master plan",
       "place": "Red Sea, Saudi Arabia",
-      "firm": "FiveD",
+      "firm": "fivD",
       "summary": "Designing an entire island with the team on site: villas, apartment blocks, hotels, roads and the beachfront.",
       "image": "",
       "kind": "island",
@@ -182,7 +185,7 @@
       "featured": false,
       "sector": "Commercial",
       "place": "Riyadh, Saudi Arabia",
-      "firm": "FiveD",
+      "firm": "fivD",
       "summary": "BIM delivery for a commercial project in the King Abdullah Financial District.",
       "image": "",
       "kind": "tower",
@@ -204,7 +207,7 @@
       "featured": false,
       "sector": "Commercial",
       "place": "Saudi Arabia",
-      "firm": "FiveD",
+      "firm": "fivD",
       "summary": "BIM delivery for a commercial development.",
       "image": "",
       "kind": "low",
@@ -282,12 +285,47 @@
       ]
     },
     {
+      "title": "fivD Academy",
+      "cat": "edu",
+      "featured": false,
+      "sector": "BIM training",
+      "place": "India",
+      "firm": "fivD",
+      "summary": "I taught nine sessions at fivD, wrote eight tutorials and designed a two-hour Revit test.",
+      "image": "",
+      "kind": "gantt",
+      "details": [
+        "I organised Batch 05 and taught two Academy sessions on 4D simulation, animation and the Navisworks Appearance Profiler.",
+        "I led three Revit sessions for the Chandigarh team on families, terrain from CAD, sheets and revisions.",
+        "In four Power BI sessions, we worked with Excel, Power Query and Revit Model Checker exports. One tutorial showed how to spot a missing view template on a sheet.",
+        "I marked the Revit test and gave feedback on modelling (50 marks), sheets (30) and annotation (20)."
+      ],
+      "facts": [
+        {
+          "label": "Date",
+          "value": "October 2024"
+        },
+        {
+          "label": "Role",
+          "value": "Trainer and Batch 05 organiser"
+        },
+        {
+          "label": "Sessions",
+          "value": "9 across three groups"
+        },
+        {
+          "label": "Tools",
+          "value": "Navisworks, Revit, Power BI"
+        }
+      ]
+    },
+    {
       "title": "School district master plans",
       "cat": "edu",
       "featured": false,
       "sector": "Education",
       "place": "California, USA",
-      "firm": "FiveD",
+      "firm": "fivD",
       "summary": "Existing layouts and proposed master plans for several California school districts, worked through with stakeholders, for LPA.",
       "image": "",
       "kind": "site",
@@ -318,7 +356,7 @@
       "featured": false,
       "sector": "Education",
       "place": "California, USA",
-      "firm": "FiveD",
+      "firm": "fivD",
       "summary": "Power BI reports built from the master plan data, with a voting feature for stakeholders.",
       "image": "",
       "kind": "chart",
@@ -340,7 +378,7 @@
       "featured": false,
       "sector": "Existing buildings",
       "place": "Orange County, USA",
-      "firm": "FiveD",
+      "firm": "fivD",
       "summary": "Digital twins of old school buildings rebuilt from hand-drawn blueprints, then gym interiors renovated.",
       "image": "",
       "kind": "court",
@@ -677,14 +715,31 @@
       "sector": "Revit add-in",
       "place": "Revit",
       "firm": "Personal",
-      "summary": "A C# ribbon add-in for Revit.",
+      "summary": "I built a Revit add-in that previews eligible elements and checks each change before reporting success.",
       "image": "",
       "kind": "ribbon",
-      "details": [],
+      "details": [
+        "Unjoin Elements, Void Cut and Structural Coping show how many elements qualify before the user starts a change.",
+        "If Revit cannot confirm a rollback, the add-in stops the batch so the user can inspect the model.",
+        "When a floor splits, I keep both pieces together and check the regenerated slab vertices before counting a move.",
+        "All three builds and 38 simulated transaction scenarios passed. Live model, rollback and Undo checks are still pending."
+      ],
       "facts": [
         {
+          "label": "Role",
+          "value": "Developer"
+        },
+        {
           "label": "Stack",
-          "value": "C#"
+          "value": "C# and the Revit API"
+        },
+        {
+          "label": "Status",
+          "value": "In development"
+        },
+        {
+          "label": "Builds",
+          "value": "Revit 2025–2027"
         }
       ]
     },
@@ -738,7 +793,7 @@
       "featured": false,
       "sector": "Revit and Dynamo",
       "place": "Revit",
-      "firm": "WAL·L",
+      "firm": "WAL+L",
       "summary": "Scripts that take repeated modelling work off the team.",
       "image": "",
       "kind": "nodes",
